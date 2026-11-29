@@ -1,0 +1,2288 @@
+partner_code,iso3,country,flow,hs2,group,trade_usd
+31,AZE,Azerbaijan,M,02,food_agri,741900.0
+32,ARG,Argentina,M,02,food_agri,243100.0
+40,AUT,Austria,M,02,food_agri,4061700.0
+56,BEL,Belgium,M,02,food_agri,422100.0
+76,BRA,Brazil,M,02,food_agri,790400.0
+208,DNK,Denmark,M,02,food_agri,15072200.0
+246,FIN,Finland,M,02,food_agri,3325200.0
+251,FRA,France,M,02,food_agri,3250100.0
+276,DEU,Germany,M,02,food_agri,367900.0
+348,HUN,Hungary,M,02,food_agri,199900.0
+380,ITA,Italy,M,02,food_agri,6817200.0
+398,KAZ,Kazakhstan,M,02,food_agri,167700.0
+417,KGZ,Kyrgyzstan,M,02,food_agri,26700.0
+428,LVA,Latvia,M,02,food_agri,1292800.0
+440,LTU,Lithuania,M,02,food_agri,210500.0
+498,MDA,Rep. of Moldova,M,02,food_agri,104200.0
+528,NLD,Netherlands,M,02,food_agri,13627000.0
+616,POL,Poland,M,02,food_agri,878900.0
+643,RUS,Russian Federation,M,02,food_agri,111005400.0
+724,ESP,Spain,M,02,food_agri,361000.0
+752,SWE,Sweden,M,02,food_agri,572800.0
+792,TUR,Türkiye,M,02,food_agri,2585000.0
+804,UKR,Ukraine,M,02,food_agri,30906200.0
+24,AGO,Angola,X,02,food_agri,96100.0
+31,AZE,Azerbaijan,X,02,food_agri,6184400.0
+51,ARM,Armenia,X,02,food_agri,1015100.0
+156,CHN,China,X,02,food_agri,203503400.0
+178,COG,Congo,X,02,food_agri,192200.0
+180,COD,Dem. Rep. of the Congo,X,02,food_agri,76000.0
+204,BEN,Benin,X,02,food_agri,23500.0
+226,GNQ,Equatorial Guinea,X,02,food_agri,18900.0
+268,GEO,Georgia,X,02,food_agri,483900.0
+288,GHA,Ghana,X,02,food_agri,1258400.0
+324,GIN,Guinea,X,02,food_agri,63500.0
+344,HKG,"China, Hong Kong SAR",X,02,food_agri,962300.0
+384,CIV,Côte d'Ivoire,X,02,food_agri,34900.0
+398,KAZ,Kazakhstan,X,02,food_agri,107900800.0
+400,JOR,Jordan,X,02,food_agri,500.0
+417,KGZ,Kyrgyzstan,X,02,food_agri,16223200.0
+458,MYS,Malaysia,X,02,food_agri,600.0
+498,MDA,Rep. of Moldova,X,02,food_agri,1138700.0
+643,RUS,Russian Federation,X,02,food_agri,527474000.0
+688,SRB,Serbia,X,02,food_agri,109400.0
+694,SLE,Sierra Leone,X,02,food_agri,15000.0
+702,SGP,Singapore,X,02,food_agri,100.0
+704,VNM,Viet Nam,X,02,food_agri,130200.0
+784,ARE,United Arab Emirates,X,02,food_agri,47600.0
+804,UKR,Ukraine,X,02,food_agri,17535400.0
+860,UZB,Uzbekistan,X,02,food_agri,76056500.0
+203,CZE,Czechia,M,04,food_agri,156600.0
+208,DNK,Denmark,M,04,food_agri,1003500.0
+246,FIN,Finland,M,04,food_agri,288300.0
+251,FRA,France,M,04,food_agri,928800.0
+276,DEU,Germany,M,04,food_agri,709100.0
+348,HUN,Hungary,M,04,food_agri,2491800.0
+364,IRN,Iran,M,04,food_agri,257500.0
+372,IRL,Ireland,M,04,food_agri,846200.0
+380,ITA,Italy,M,04,food_agri,2193400.0
+398,KAZ,Kazakhstan,M,04,food_agri,5800.0
+440,LTU,Lithuania,M,04,food_agri,1668800.0
+528,NLD,Netherlands,M,04,food_agri,2418100.0
+616,POL,Poland,M,04,food_agri,5761400.0
+643,RUS,Russian Federation,M,04,food_agri,52139300.0
+688,SRB,Serbia,M,04,food_agri,196600.0
+724,ESP,Spain,M,04,food_agri,104500.0
+792,TUR,Türkiye,M,04,food_agri,100.0
+4,AFG,Afghanistan,X,04,food_agri,90700.0
+28,ATG,Antigua and Barbuda,X,04,food_agri,100.0
+31,AZE,Azerbaijan,X,04,food_agri,20009600.0
+50,BGD,Bangladesh,X,04,food_agri,15526600.0
+51,ARM,Armenia,X,04,food_agri,15496000.0
+100,BGR,Bulgaria,X,04,food_agri,128500.0
+124,CAN,Canada,X,04,food_agri,126200.0
+156,CHN,China,X,04,food_agri,122085700.0
+192,CUB,Cuba,X,04,food_agri,1676700.0
+268,GEO,Georgia,X,04,food_agri,8990900.0
+270,GMB,Gambia,X,04,food_agri,61100.0
+344,HKG,"China, Hong Kong SAR",X,04,food_agri,133000.0
+360,IDN,Indonesia,X,04,food_agri,4318000.0
+368,IRQ,Iraq,X,04,food_agri,413900.0
+376,ISR,Israel,X,04,food_agri,260600.0
+384,CIV,Côte d'Ivoire,X,04,food_agri,150400.0
+392,JPN,Japan,X,04,food_agri,4403000.0
+398,KAZ,Kazakhstan,X,04,food_agri,106632500.0
+400,JOR,Jordan,X,04,food_agri,1196400.0
+414,KWT,Kuwait,X,04,food_agri,66800.0
+417,KGZ,Kyrgyzstan,X,04,food_agri,5755200.0
+422,LBN,Lebanon,X,04,food_agri,526300.0
+428,LVA,Latvia,X,04,food_agri,100.0
+430,LBR,Liberia,X,04,food_agri,122500.0
+434,LBY,Libya,X,04,food_agri,751900.0
+440,LTU,Lithuania,X,04,food_agri,1572400.0
+458,MYS,Malaysia,X,04,food_agri,4800500.0
+478,MRT,Mauritania,X,04,food_agri,359000.0
+496,MNG,Mongolia,X,04,food_agri,12103100.0
+498,MDA,Rep. of Moldova,X,04,food_agri,12605200.0
+512,OMN,Oman,X,04,food_agri,493000.0
+566,NGA,Nigeria,X,04,food_agri,76000.0
+586,PAK,Pakistan,X,04,food_agri,662600.0
+608,PHL,Philippines,X,04,food_agri,10372000.0
+616,POL,Poland,X,04,food_agri,953100.0
+634,QAT,Qatar,X,04,food_agri,480900.0
+643,RUS,Russian Federation,X,04,food_agri,2236981200.0
+682,SAU,Saudi Arabia,X,04,food_agri,3393900.0
+688,SRB,Serbia,X,04,food_agri,526400.0
+702,SGP,Singapore,X,04,food_agri,394400.0
+704,VNM,Viet Nam,X,04,food_agri,4927600.0
+760,SYR,Syria,X,04,food_agri,2929600.0
+762,TJK,Tajikistan,X,04,food_agri,942700.0
+764,THA,Thailand,X,04,food_agri,2896700.0
+784,ARE,United Arab Emirates,X,04,food_agri,878900.0
+792,TUR,Türkiye,X,04,food_agri,237500.0
+795,TKM,Turkmenistan,X,04,food_agri,1729800.0
+804,UKR,Ukraine,X,04,food_agri,90381500.0
+818,EGY,Egypt,X,04,food_agri,918800.0
+842,USA,USA,X,04,food_agri,1131900.0
+860,UZB,Uzbekistan,X,04,food_agri,10689300.0
+862,VEN,Venezuela,X,04,food_agri,604000.0
+887,YEM,Yemen,X,04,food_agri,1460600.0
+894,ZMB,Zambia,X,04,food_agri,67500.0
+31,AZE,Azerbaijan,M,15,food_agri,3500.0
+32,ARG,Argentina,M,15,food_agri,200.0
+40,AUT,Austria,M,15,food_agri,88100.0
+56,BEL,Belgium,M,15,food_agri,164500.0
+76,BRA,Brazil,M,15,food_agri,242700.0
+144,LKA,Sri Lanka,M,15,food_agri,81400.0
+152,CHL,Chile,M,15,food_agri,3500.0
+156,CHN,China,M,15,food_agri,570900.0
+203,CZE,Czechia,M,15,food_agri,13100.0
+208,DNK,Denmark,M,15,food_agri,484900.0
+214,DOM,Dominican Rep.,M,15,food_agri,49700.0
+233,EST,Estonia,M,15,food_agri,134400.0
+246,FIN,Finland,M,15,food_agri,243500.0
+251,FRA,France,M,15,food_agri,85700.0
+276,DEU,Germany,M,15,food_agri,1103500.0
+288,GHA,Ghana,M,15,food_agri,72100.0
+300,GRC,Greece,M,15,food_agri,210600.0
+348,HUN,Hungary,M,15,food_agri,1100.0
+352,ISL,Iceland,M,15,food_agri,342100.0
+360,IDN,Indonesia,M,15,food_agri,10056800.0
+364,IRN,Iran,M,15,food_agri,124100.0
+376,ISR,Israel,M,15,food_agri,107600.0
+380,ITA,Italy,M,15,food_agri,2930200.0
+392,JPN,Japan,M,15,food_agri,4100.0
+404,KEN,Kenya,M,15,food_agri,3900.0
+428,LVA,Latvia,M,15,food_agri,33700.0
+440,LTU,Lithuania,M,15,food_agri,523800.0
+458,MYS,Malaysia,M,15,food_agri,1594000.0
+484,MEX,Mexico,M,15,food_agri,2500.0
+504,MAR,Morocco,M,15,food_agri,16500.0
+528,NLD,Netherlands,M,15,food_agri,1251100.0
+579,NOR,Norway,M,15,food_agri,448000.0
+591,PAN,Panama,M,15,food_agri,5200.0
+604,PER,Peru,M,15,food_agri,4800.0
+608,PHL,Philippines,M,15,food_agri,300.0
+616,POL,Poland,M,15,food_agri,151100.0
+620,PRT,Portugal,M,15,food_agri,36900.0
+642,ROU,Romania,M,15,food_agri,22300.0
+643,RUS,Russian Federation,M,15,food_agri,191436200.0
+688,SRB,Serbia,M,15,food_agri,114700.0
+699,IND,India,M,15,food_agri,688400.0
+703,SVK,Slovakia,M,15,food_agri,4400.0
+704,VNM,Viet Nam,M,15,food_agri,10800.0
+705,SVN,Slovenia,M,15,food_agri,1700.0
+710,ZAF,South Africa,M,15,food_agri,3400.0
+724,ESP,Spain,M,15,food_agri,3046400.0
+752,SWE,Sweden,M,15,food_agri,3537600.0
+757,CHE,Switzerland,M,15,food_agri,46300.0
+760,SYR,Syria,M,15,food_agri,125200.0
+764,THA,Thailand,M,15,food_agri,4000.0
+784,ARE,United Arab Emirates,M,15,food_agri,600.0
+788,TUN,Tunisia,M,15,food_agri,100.0
+792,TUR,Türkiye,M,15,food_agri,409500.0
+804,UKR,Ukraine,M,15,food_agri,11190800.0
+818,EGY,Egypt,M,15,food_agri,13900.0
+826,GBR,United Kingdom,M,15,food_agri,359000.0
+842,USA,USA,M,15,food_agri,58700.0
+854,BFA,Burkina Faso,M,15,food_agri,1500.0
+31,AZE,Azerbaijan,X,15,food_agri,34500.0
+51,ARM,Armenia,X,15,food_agri,150200.0
+56,BEL,Belgium,X,15,food_agri,107300.0
+124,CAN,Canada,X,15,food_agri,3900.0
+156,CHN,China,X,15,food_agri,14806100.0
+203,CZE,Czechia,X,15,food_agri,295400.0
+208,DNK,Denmark,X,15,food_agri,18575700.0
+233,EST,Estonia,X,15,food_agri,3898400.0
+268,GEO,Georgia,X,15,food_agri,12900.0
+276,DEU,Germany,X,15,food_agri,12882200.0
+344,HKG,"China, Hong Kong SAR",X,15,food_agri,4800.0
+376,ISR,Israel,X,15,food_agri,7178700.0
+398,KAZ,Kazakhstan,X,15,food_agri,1501100.0
+417,KGZ,Kyrgyzstan,X,15,food_agri,401600.0
+428,LVA,Latvia,X,15,food_agri,24002100.0
+440,LTU,Lithuania,X,15,food_agri,44445800.0
+496,MNG,Mongolia,X,15,food_agri,28500.0
+498,MDA,Rep. of Moldova,X,15,food_agri,65400.0
+528,NLD,Netherlands,X,15,food_agri,7635800.0
+579,NOR,Norway,X,15,food_agri,74210400.0
+616,POL,Poland,X,15,food_agri,65358200.0
+643,RUS,Russian Federation,X,15,food_agri,248620200.0
+682,SAU,Saudi Arabia,X,15,food_agri,18800.0
+702,SGP,Singapore,X,15,food_agri,217500.0
+704,VNM,Viet Nam,X,15,food_agri,114900.0
+752,SWE,Sweden,X,15,food_agri,1435400.0
+762,TJK,Tajikistan,X,15,food_agri,49600.0
+795,TKM,Turkmenistan,X,15,food_agri,122600.0
+804,UKR,Ukraine,X,15,food_agri,784100.0
+826,GBR,United Kingdom,X,15,food_agri,84400.0
+860,UZB,Uzbekistan,X,15,food_agri,4000.0
+31,AZE,Azerbaijan,M,17,food_agri,3900.0
+32,ARG,Argentina,M,17,food_agri,100.0
+40,AUT,Austria,M,17,food_agri,965200.0
+56,BEL,Belgium,M,17,food_agri,308000.0
+76,BRA,Brazil,M,17,food_agri,134300.0
+100,BGR,Bulgaria,M,17,food_agri,33800.0
+124,CAN,Canada,M,17,food_agri,51100.0
+144,LKA,Sri Lanka,M,17,food_agri,4300.0
+156,CHN,China,M,17,food_agri,858300.0
+170,COL,Colombia,M,17,food_agri,16300.0
+203,CZE,Czechia,M,17,food_agri,274600.0
+208,DNK,Denmark,M,17,food_agri,7200.0
+246,FIN,Finland,M,17,food_agri,40200.0
+251,FRA,France,M,17,food_agri,74800.0
+276,DEU,Germany,M,17,food_agri,3542700.0
+348,HUN,Hungary,M,17,food_agri,99000.0
+360,IDN,Indonesia,M,17,food_agri,1700.0
+364,IRN,Iran,M,17,food_agri,31400.0
+372,IRL,Ireland,M,17,food_agri,242400.0
+376,ISR,Israel,M,17,food_agri,13600.0
+380,ITA,Italy,M,17,food_agri,664700.0
+392,JPN,Japan,M,17,food_agri,400.0
+398,KAZ,Kazakhstan,M,17,food_agri,250100.0
+428,LVA,Latvia,M,17,food_agri,103700.0
+440,LTU,Lithuania,M,17,food_agri,1428500.0
+454,MWI,Malawi,M,17,food_agri,1300.0
+458,MYS,Malaysia,M,17,food_agri,1300.0
+480,MUS,Mauritius,M,17,food_agri,6100.0
+484,MEX,Mexico,M,17,food_agri,3100.0
+498,MDA,Rep. of Moldova,M,17,food_agri,24200.0
+528,NLD,Netherlands,M,17,food_agri,821700.0
+554,NZL,New Zealand,M,17,food_agri,900.0
+579,NOR,Norway,M,17,food_agri,800.0
+586,PAK,Pakistan,M,17,food_agri,300100.0
+616,POL,Poland,M,17,food_agri,2556400.0
+642,ROU,Romania,M,17,food_agri,300.0
+643,RUS,Russian Federation,M,17,food_agri,50166200.0
+699,IND,India,M,17,food_agri,434200.0
+703,SVK,Slovakia,M,17,food_agri,73800.0
+704,VNM,Viet Nam,M,17,food_agri,9900.0
+705,SVN,Slovenia,M,17,food_agri,31100.0
+724,ESP,Spain,M,17,food_agri,1928300.0
+752,SWE,Sweden,M,17,food_agri,11600.0
+757,CHE,Switzerland,M,17,food_agri,243000.0
+760,SYR,Syria,M,17,food_agri,35500.0
+764,THA,Thailand,M,17,food_agri,500.0
+784,ARE,United Arab Emirates,M,17,food_agri,18500.0
+788,TUN,Tunisia,M,17,food_agri,1600.0
+792,TUR,Türkiye,M,17,food_agri,3455100.0
+804,UKR,Ukraine,M,17,food_agri,7330400.0
+807,MKD,North Macedonia,M,17,food_agri,800.0
+826,GBR,United Kingdom,M,17,food_agri,134700.0
+842,USA,USA,M,17,food_agri,154200.0
+860,UZB,Uzbekistan,M,17,food_agri,96400.0
+4,AFG,Afghanistan,X,17,food_agri,500.0
+31,AZE,Azerbaijan,X,17,food_agri,443900.0
+51,ARM,Armenia,X,17,food_agri,424600.0
+100,BGR,Bulgaria,X,17,food_agri,500.0
+124,CAN,Canada,X,17,food_agri,34800.0
+156,CHN,China,X,17,food_agri,15262100.0
+233,EST,Estonia,X,17,food_agri,27100.0
+268,GEO,Georgia,X,17,food_agri,422000.0
+276,DEU,Germany,X,17,food_agri,3806800.0
+368,IRQ,Iraq,X,17,food_agri,7700.0
+376,ISR,Israel,X,17,food_agri,45700.0
+398,KAZ,Kazakhstan,X,17,food_agri,21073700.0
+400,JOR,Jordan,X,17,food_agri,200.0
+410,KOR,Rep. of Korea,X,17,food_agri,11500.0
+417,KGZ,Kyrgyzstan,X,17,food_agri,4213700.0
+428,LVA,Latvia,X,17,food_agri,1145000.0
+434,LBY,Libya,X,17,food_agri,300.0
+440,LTU,Lithuania,X,17,food_agri,3841600.0
+496,MNG,Mongolia,X,17,food_agri,39500.0
+498,MDA,Rep. of Moldova,X,17,food_agri,2579400.0
+579,NOR,Norway,X,17,food_agri,2667900.0
+616,POL,Poland,X,17,food_agri,49100.0
+642,ROU,Romania,X,17,food_agri,700.0
+643,RUS,Russian Federation,X,17,food_agri,76595500.0
+688,SRB,Serbia,X,17,food_agri,800.0
+702,SGP,Singapore,X,17,food_agri,1800.0
+762,TJK,Tajikistan,X,17,food_agri,5634200.0
+784,ARE,United Arab Emirates,X,17,food_agri,200.0
+795,TKM,Turkmenistan,X,17,food_agri,144700.0
+804,UKR,Ukraine,X,17,food_agri,862900.0
+842,USA,USA,X,17,food_agri,111800.0
+860,UZB,Uzbekistan,X,17,food_agri,39200.0
+32,ARG,Argentina,M,23,food_agri,107482900.0
+40,AUT,Austria,M,23,food_agri,2909900.0
+56,BEL,Belgium,M,23,food_agri,8013400.0
+70,BIH,Bosnia Herzegovina,M,23,food_agri,68400.0
+76,BRA,Brazil,M,23,food_agri,13868100.0
+124,CAN,Canada,M,23,food_agri,2109900.0
+156,CHN,China,M,23,food_agri,3667100.0
+203,CZE,Czechia,M,23,food_agri,1337700.0
+208,DNK,Denmark,M,23,food_agri,5315500.0
+233,EST,Estonia,M,23,food_agri,292400.0
+246,FIN,Finland,M,23,food_agri,656300.0
+251,FRA,France,M,23,food_agri,2510000.0
+270,GMB,Gambia,M,23,food_agri,388500.0
+276,DEU,Germany,M,23,food_agri,11548000.0
+348,HUN,Hungary,M,23,food_agri,370600.0
+360,IDN,Indonesia,M,23,food_agri,445100.0
+372,IRL,Ireland,M,23,food_agri,375600.0
+380,ITA,Italy,M,23,food_agri,4167100.0
+398,KAZ,Kazakhstan,M,23,food_agri,629400.0
+410,KOR,Rep. of Korea,M,23,food_agri,26400.0
+422,LBN,Lebanon,M,23,food_agri,300.0
+428,LVA,Latvia,M,23,food_agri,1541600.0
+440,LTU,Lithuania,M,23,food_agri,1009700.0
+458,MYS,Malaysia,M,23,food_agri,286300.0
+478,MRT,Mauritania,M,23,food_agri,822700.0
+484,MEX,Mexico,M,23,food_agri,25400.0
+498,MDA,Rep. of Moldova,M,23,food_agri,9100.0
+528,NLD,Netherlands,M,23,food_agri,2704400.0
+608,PHL,Philippines,M,23,food_agri,400.0
+616,POL,Poland,M,23,food_agri,1563800.0
+643,RUS,Russian Federation,M,23,food_agri,162647600.0
+682,SAU,Saudi Arabia,M,23,food_agri,15700.0
+688,SRB,Serbia,M,23,food_agri,1125900.0
+705,SVN,Slovenia,M,23,food_agri,89100.0
+724,ESP,Spain,M,23,food_agri,2933300.0
+752,SWE,Sweden,M,23,food_agri,157600.0
+757,CHE,Switzerland,M,23,food_agri,688800.0
+764,THA,Thailand,M,23,food_agri,6100.0
+792,TUR,Türkiye,M,23,food_agri,67000.0
+804,UKR,Ukraine,M,23,food_agri,184693700.0
+826,GBR,United Kingdom,M,23,food_agri,1131700.0
+842,USA,USA,M,23,food_agri,1569800.0
+31,AZE,Azerbaijan,X,23,food_agri,4000.0
+51,ARM,Armenia,X,23,food_agri,961900.0
+100,BGR,Bulgaria,X,23,food_agri,78700.0
+104,MMR,Myanmar,X,23,food_agri,77800.0
+124,CAN,Canada,X,23,food_agri,105900.0
+144,LKA,Sri Lanka,X,23,food_agri,74000.0
+156,CHN,China,X,23,food_agri,149500.0
+208,DNK,Denmark,X,23,food_agri,9089200.0
+233,EST,Estonia,X,23,food_agri,4899400.0
+268,GEO,Georgia,X,23,food_agri,565400.0
+276,DEU,Germany,X,23,food_agri,4882900.0
+360,IDN,Indonesia,X,23,food_agri,403900.0
+368,IRQ,Iraq,X,23,food_agri,1100.0
+372,IRL,Ireland,X,23,food_agri,1466000.0
+398,KAZ,Kazakhstan,X,23,food_agri,633500.0
+417,KGZ,Kyrgyzstan,X,23,food_agri,43800.0
+428,LVA,Latvia,X,23,food_agri,3405400.0
+434,LBY,Libya,X,23,food_agri,23400.0
+440,LTU,Lithuania,X,23,food_agri,13607000.0
+504,MAR,Morocco,X,23,food_agri,489800.0
+528,NLD,Netherlands,X,23,food_agri,263900.0
+579,NOR,Norway,X,23,food_agri,442500.0
+616,POL,Poland,X,23,food_agri,18487300.0
+634,QAT,Qatar,X,23,food_agri,3600.0
+643,RUS,Russian Federation,X,23,food_agri,232462900.0
+682,SAU,Saudi Arabia,X,23,food_agri,66700.0
+702,SGP,Singapore,X,23,food_agri,899300.0
+704,VNM,Viet Nam,X,23,food_agri,2619600.0
+762,TJK,Tajikistan,X,23,food_agri,1205600.0
+784,ARE,United Arab Emirates,X,23,food_agri,51300.0
+804,UKR,Ukraine,X,23,food_agri,13922200.0
+826,GBR,United Kingdom,X,23,food_agri,2357500.0
+842,USA,USA,X,23,food_agri,62700.0
+860,UZB,Uzbekistan,X,23,food_agri,247500.0
+31,AZE,Azerbaijan,M,44,wood_furniture,100.0
+36,AUS,Australia,M,44,wood_furniture,100.0
+40,AUT,Austria,M,44,wood_furniture,1201600.0
+51,ARM,Armenia,M,44,wood_furniture,5800.0
+56,BEL,Belgium,M,44,wood_furniture,575000.0
+70,BIH,Bosnia Herzegovina,M,44,wood_furniture,100.0
+76,BRA,Brazil,M,44,wood_furniture,23800.0
+100,BGR,Bulgaria,M,44,wood_furniture,400.0
+120,CMR,Cameroon,M,44,wood_furniture,74000.0
+124,CAN,Canada,M,44,wood_furniture,23100.0
+144,LKA,Sri Lanka,M,44,wood_furniture,100.0
+156,CHN,China,M,44,wood_furniture,5102900.0
+178,COG,Congo,M,44,wood_furniture,11800.0
+191,HRV,Croatia,M,44,wood_furniture,810600.0
+203,CZE,Czechia,M,44,wood_furniture,704600.0
+208,DNK,Denmark,M,44,wood_furniture,440600.0
+218,ECU,Ecuador,M,44,wood_furniture,200.0
+233,EST,Estonia,M,44,wood_furniture,1458200.0
+246,FIN,Finland,M,44,wood_furniture,39400.0
+251,FRA,France,M,44,wood_furniture,298300.0
+266,GAB,Gabon,M,44,wood_furniture,40900.0
+268,GEO,Georgia,M,44,wood_furniture,400.0
+276,DEU,Germany,M,44,wood_furniture,5422600.0
+288,GHA,Ghana,M,44,wood_furniture,8100.0
+300,GRC,Greece,M,44,wood_furniture,1400.0
+348,HUN,Hungary,M,44,wood_furniture,480600.0
+360,IDN,Indonesia,M,44,wood_furniture,527800.0
+372,IRL,Ireland,M,44,wood_furniture,39200.0
+376,ISR,Israel,M,44,wood_furniture,2200.0
+380,ITA,Italy,M,44,wood_furniture,3861700.0
+392,JPN,Japan,M,44,wood_furniture,1000.0
+398,KAZ,Kazakhstan,M,44,wood_furniture,344100.0
+404,KEN,Kenya,M,44,wood_furniture,3700.0
+410,KOR,Rep. of Korea,M,44,wood_furniture,100.0
+428,LVA,Latvia,M,44,wood_furniture,181900.0
+440,LTU,Lithuania,M,44,wood_furniture,1826100.0
+458,MYS,Malaysia,M,44,wood_furniture,3400.0
+462,MDV,Maldives,M,44,wood_furniture,200.0
+484,MEX,Mexico,M,44,wood_furniture,100.0
+498,MDA,Rep. of Moldova,M,44,wood_furniture,41900.0
+508,MOZ,Mozambique,M,44,wood_furniture,100.0
+524,NPL,Nepal,M,44,wood_furniture,4500.0
+528,NLD,Netherlands,M,44,wood_furniture,225500.0
+554,NZL,New Zealand,M,44,wood_furniture,7600.0
+579,NOR,Norway,M,44,wood_furniture,29600.0
+586,PAK,Pakistan,M,44,wood_furniture,2500.0
+600,PRY,Paraguay,M,44,wood_furniture,33700.0
+604,PER,Peru,M,44,wood_furniture,57100.0
+608,PHL,Philippines,M,44,wood_furniture,53000.0
+616,POL,Poland,M,44,wood_furniture,29599200.0
+620,PRT,Portugal,M,44,wood_furniture,51100.0
+642,ROU,Romania,M,44,wood_furniture,846900.0
+643,RUS,Russian Federation,M,44,wood_furniture,174491000.0
+674,SMR,San Marino,M,44,wood_furniture,100.0
+688,SRB,Serbia,M,44,wood_furniture,352400.0
+699,IND,India,M,44,wood_furniture,67000.0
+703,SVK,Slovakia,M,44,wood_furniture,24900.0
+704,VNM,Viet Nam,M,44,wood_furniture,50800.0
+705,SVN,Slovenia,M,44,wood_furniture,145800.0
+724,ESP,Spain,M,44,wood_furniture,544600.0
+752,SWE,Sweden,M,44,wood_furniture,146600.0
+757,CHE,Switzerland,M,44,wood_furniture,828600.0
+764,THA,Thailand,M,44,wood_furniture,45600.0
+792,TUR,Türkiye,M,44,wood_furniture,2502000.0
+804,UKR,Ukraine,M,44,wood_furniture,21406300.0
+826,GBR,United Kingdom,M,44,wood_furniture,34300.0
+842,USA,USA,M,44,wood_furniture,1452700.0
+860,UZB,Uzbekistan,M,44,wood_furniture,100.0
+4,AFG,Afghanistan,X,44,wood_furniture,11400.0
+8,ALB,Albania,X,44,wood_furniture,97400.0
+31,AZE,Azerbaijan,X,44,wood_furniture,19449100.0
+36,AUS,Australia,X,44,wood_furniture,34300.0
+40,AUT,Austria,X,44,wood_furniture,4131800.0
+48,BHR,Bahrain,X,44,wood_furniture,268800.0
+51,ARM,Armenia,X,44,wood_furniture,3170100.0
+56,BEL,Belgium,X,44,wood_furniture,68667700.0
+70,BIH,Bosnia Herzegovina,X,44,wood_furniture,264900.0
+100,BGR,Bulgaria,X,44,wood_furniture,9397000.0
+124,CAN,Canada,X,44,wood_furniture,2486300.0
+156,CHN,China,X,44,wood_furniture,77919100.0
+191,HRV,Croatia,X,44,wood_furniture,1843100.0
+196,CYP,Cyprus,X,44,wood_furniture,10800.0
+203,CZE,Czechia,X,44,wood_furniture,15212000.0
+208,DNK,Denmark,X,44,wood_furniture,44662200.0
+214,DOM,Dominican Rep.,X,44,wood_furniture,3500.0
+233,EST,Estonia,X,44,wood_furniture,44159200.0
+234,FRO,Faroe Isds,X,44,wood_furniture,3600.0
+246,FIN,Finland,X,44,wood_furniture,1199800.0
+251,FRA,France,X,44,wood_furniture,20309200.0
+268,GEO,Georgia,X,44,wood_furniture,6577300.0
+276,DEU,Germany,X,44,wood_furniture,212185700.0
+300,GRC,Greece,X,44,wood_furniture,446900.0
+320,GTM,Guatemala,X,44,wood_furniture,185400.0
+344,HKG,"China, Hong Kong SAR",X,44,wood_furniture,64900.0
+348,HUN,Hungary,X,44,wood_furniture,16520000.0
+360,IDN,Indonesia,X,44,wood_furniture,119200.0
+364,IRN,Iran,X,44,wood_furniture,1783200.0
+368,IRQ,Iraq,X,44,wood_furniture,620200.0
+372,IRL,Ireland,X,44,wood_furniture,1269100.0
+376,ISR,Israel,X,44,wood_furniture,1475700.0
+380,ITA,Italy,X,44,wood_furniture,27248300.0
+392,JPN,Japan,X,44,wood_furniture,1378000.0
+398,KAZ,Kazakhstan,X,44,wood_furniture,33171700.0
+400,JOR,Jordan,X,44,wood_furniture,7100.0
+410,KOR,Rep. of Korea,X,44,wood_furniture,68100.0
+414,KWT,Kuwait,X,44,wood_furniture,4400.0
+417,KGZ,Kyrgyzstan,X,44,wood_furniture,5940900.0
+422,LBN,Lebanon,X,44,wood_furniture,17300.0
+428,LVA,Latvia,X,44,wood_furniture,276369600.0
+434,LBY,Libya,X,44,wood_furniture,1136200.0
+440,LTU,Lithuania,X,44,wood_furniture,305914700.0
+442,LUX,Luxembourg,X,44,wood_furniture,418300.0
+470,MLT,Malta,X,44,wood_furniture,4600.0
+496,MNG,Mongolia,X,44,wood_furniture,395000.0
+498,MDA,Rep. of Moldova,X,44,wood_furniture,17912500.0
+499,MNE,Montenegro,X,44,wood_furniture,2800.0
+524,NPL,Nepal,X,44,wood_furniture,6100.0
+528,NLD,Netherlands,X,44,wood_furniture,84165300.0
+554,NZL,New Zealand,X,44,wood_furniture,17800.0
+579,NOR,Norway,X,44,wood_furniture,2099500.0
+586,PAK,Pakistan,X,44,wood_furniture,118000.0
+616,POL,Poland,X,44,wood_furniture,365182300.0
+620,PRT,Portugal,X,44,wood_furniture,19000.0
+642,ROU,Romania,X,44,wood_furniture,40255700.0
+643,RUS,Russian Federation,X,44,wood_furniture,304566000.0
+682,SAU,Saudi Arabia,X,44,wood_furniture,136700.0
+688,SRB,Serbia,X,44,wood_furniture,4251600.0
+699,IND,India,X,44,wood_furniture,259900.0
+702,SGP,Singapore,X,44,wood_furniture,767700.0
+703,SVK,Slovakia,X,44,wood_furniture,4040700.0
+705,SVN,Slovenia,X,44,wood_furniture,827000.0
+724,ESP,Spain,X,44,wood_furniture,3492800.0
+752,SWE,Sweden,X,44,wood_furniture,9650000.0
+757,CHE,Switzerland,X,44,wood_furniture,2803700.0
+762,TJK,Tajikistan,X,44,wood_furniture,3179800.0
+764,THA,Thailand,X,44,wood_furniture,19500.0
+784,ARE,United Arab Emirates,X,44,wood_furniture,399800.0
+792,TUR,Türkiye,X,44,wood_furniture,2493500.0
+795,TKM,Turkmenistan,X,44,wood_furniture,570000.0
+800,UGA,Uganda,X,44,wood_furniture,42000.0
+804,UKR,Ukraine,X,44,wood_furniture,141661400.0
+818,EGY,Egypt,X,44,wood_furniture,348000.0
+826,GBR,United Kingdom,X,44,wood_furniture,61387600.0
+842,USA,USA,X,44,wood_furniture,65182800.0
+860,UZB,Uzbekistan,X,44,wood_furniture,7049300.0
+8,ALB,Albania,M,94,wood_furniture,100.0
+32,ARG,Argentina,M,94,wood_furniture,300.0
+36,AUS,Australia,M,94,wood_furniture,14400.0
+40,AUT,Austria,M,94,wood_furniture,2971200.0
+51,ARM,Armenia,M,94,wood_furniture,128300.0
+56,BEL,Belgium,M,94,wood_furniture,590600.0
+70,BIH,Bosnia Herzegovina,M,94,wood_furniture,26000.0
+76,BRA,Brazil,M,94,wood_furniture,800.0
+100,BGR,Bulgaria,M,94,wood_furniture,123000.0
+124,CAN,Canada,M,94,wood_furniture,9800.0
+144,LKA,Sri Lanka,M,94,wood_furniture,500.0
+156,CHN,China,M,94,wood_furniture,86933500.0
+170,COL,Colombia,M,94,wood_furniture,109900.0
+178,COG,Congo,M,94,wood_furniture,100.0
+191,HRV,Croatia,M,94,wood_furniture,95500.0
+203,CZE,Czechia,M,94,wood_furniture,2791100.0
+208,DNK,Denmark,M,94,wood_furniture,1043800.0
+233,EST,Estonia,M,94,wood_furniture,146500.0
+246,FIN,Finland,M,94,wood_furniture,1059100.0
+251,FRA,France,M,94,wood_furniture,983200.0
+268,GEO,Georgia,M,94,wood_furniture,238400.0
+276,DEU,Germany,M,94,wood_furniture,15819000.0
+300,GRC,Greece,M,94,wood_furniture,66400.0
+344,HKG,"China, Hong Kong SAR",M,94,wood_furniture,5700.0
+348,HUN,Hungary,M,94,wood_furniture,445800.0
+360,IDN,Indonesia,M,94,wood_furniture,334500.0
+364,IRN,Iran,M,94,wood_furniture,6600.0
+372,IRL,Ireland,M,94,wood_furniture,16800.0
+376,ISR,Israel,M,94,wood_furniture,366000.0
+380,ITA,Italy,M,94,wood_furniture,35195900.0
+392,JPN,Japan,M,94,wood_furniture,255700.0
+398,KAZ,Kazakhstan,M,94,wood_furniture,279700.0
+404,KEN,Kenya,M,94,wood_furniture,200.0
+410,KOR,Rep. of Korea,M,94,wood_furniture,455800.0
+417,KGZ,Kyrgyzstan,M,94,wood_furniture,400.0
+428,LVA,Latvia,M,94,wood_furniture,303800.0
+440,LTU,Lithuania,M,94,wood_furniture,6255900.0
+442,LUX,Luxembourg,M,94,wood_furniture,900.0
+458,MYS,Malaysia,M,94,wood_furniture,448000.0
+470,MLT,Malta,M,94,wood_furniture,500.0
+484,MEX,Mexico,M,94,wood_furniture,29500.0
+498,MDA,Rep. of Moldova,M,94,wood_furniture,41600.0
+504,MAR,Morocco,M,94,wood_furniture,500.0
+528,NLD,Netherlands,M,94,wood_furniture,1157300.0
+554,NZL,New Zealand,M,94,wood_furniture,500.0
+579,NOR,Norway,M,94,wood_furniture,57500.0
+586,PAK,Pakistan,M,94,wood_furniture,200.0
+608,PHL,Philippines,M,94,wood_furniture,4500.0
+616,POL,Poland,M,94,wood_furniture,23559700.0
+620,PRT,Portugal,M,94,wood_furniture,621600.0
+642,ROU,Romania,M,94,wood_furniture,743500.0
+643,RUS,Russian Federation,M,94,wood_furniture,134508300.0
+674,SMR,San Marino,M,94,wood_furniture,9400.0
+686,SEN,Senegal,M,94,wood_furniture,300.0
+688,SRB,Serbia,M,94,wood_furniture,176600.0
+699,IND,India,M,94,wood_furniture,332600.0
+702,SGP,Singapore,M,94,wood_furniture,800.0
+703,SVK,Slovakia,M,94,wood_furniture,401900.0
+704,VNM,Viet Nam,M,94,wood_furniture,998700.0
+705,SVN,Slovenia,M,94,wood_furniture,3949800.0
+710,ZAF,South Africa,M,94,wood_furniture,200.0
+724,ESP,Spain,M,94,wood_furniture,2496900.0
+752,SWE,Sweden,M,94,wood_furniture,208700.0
+757,CHE,Switzerland,M,94,wood_furniture,7661700.0
+760,SYR,Syria,M,94,wood_furniture,1400.0
+764,THA,Thailand,M,94,wood_furniture,14900.0
+784,ARE,United Arab Emirates,M,94,wood_furniture,11900.0
+788,TUN,Tunisia,M,94,wood_furniture,300.0
+792,TUR,Türkiye,M,94,wood_furniture,15931500.0
+795,TKM,Turkmenistan,M,94,wood_furniture,5100.0
+804,UKR,Ukraine,M,94,wood_furniture,15181700.0
+807,MKD,North Macedonia,M,94,wood_furniture,102800.0
+818,EGY,Egypt,M,94,wood_furniture,15400.0
+826,GBR,United Kingdom,M,94,wood_furniture,1004100.0
+842,USA,USA,M,94,wood_furniture,1150300.0
+858,URY,Uruguay,M,94,wood_furniture,300.0
+20,AND,Andorra,X,94,wood_furniture,135900.0
+24,AGO,Angola,X,94,wood_furniture,32400.0
+31,AZE,Azerbaijan,X,94,wood_furniture,4657300.0
+36,AUS,Australia,X,94,wood_furniture,1300.0
+40,AUT,Austria,X,94,wood_furniture,2996500.0
+50,BGD,Bangladesh,X,94,wood_furniture,30900.0
+51,ARM,Armenia,X,94,wood_furniture,3640200.0
+56,BEL,Belgium,X,94,wood_furniture,9020500.0
+70,BIH,Bosnia Herzegovina,X,94,wood_furniture,740000.0
+100,BGR,Bulgaria,X,94,wood_furniture,418300.0
+124,CAN,Canada,X,94,wood_furniture,6009800.0
+152,CHL,Chile,X,94,wood_furniture,2200.0
+156,CHN,China,X,94,wood_furniture,2199200.0
+178,COG,Congo,X,94,wood_furniture,900.0
+191,HRV,Croatia,X,94,wood_furniture,290400.0
+192,CUB,Cuba,X,94,wood_furniture,8800.0
+196,CYP,Cyprus,X,94,wood_furniture,119200.0
+203,CZE,Czechia,X,94,wood_furniture,5380500.0
+208,DNK,Denmark,X,94,wood_furniture,2780200.0
+233,EST,Estonia,X,94,wood_furniture,3559700.0
+234,FRO,Faroe Isds,X,94,wood_furniture,6100.0
+246,FIN,Finland,X,94,wood_furniture,243700.0
+251,FRA,France,X,94,wood_furniture,31521000.0
+268,GEO,Georgia,X,94,wood_furniture,1638300.0
+276,DEU,Germany,X,94,wood_furniture,142019100.0
+300,GRC,Greece,X,94,wood_furniture,91700.0
+324,GIN,Guinea,X,94,wood_furniture,1000.0
+348,HUN,Hungary,X,94,wood_furniture,3717800.0
+352,ISL,Iceland,X,94,wood_furniture,46200.0
+360,IDN,Indonesia,X,94,wood_furniture,98700.0
+368,IRQ,Iraq,X,94,wood_furniture,1500.0
+372,IRL,Ireland,X,94,wood_furniture,652000.0
+376,ISR,Israel,X,94,wood_furniture,137600.0
+380,ITA,Italy,X,94,wood_furniture,7076000.0
+392,JPN,Japan,X,94,wood_furniture,300.0
+398,KAZ,Kazakhstan,X,94,wood_furniture,56734700.0
+400,JOR,Jordan,X,94,wood_furniture,500.0
+417,KGZ,Kyrgyzstan,X,94,wood_furniture,2427300.0
+422,LBN,Lebanon,X,94,wood_furniture,32700.0
+428,LVA,Latvia,X,94,wood_furniture,9814200.0
+440,LTU,Lithuania,X,94,wood_furniture,37953300.0
+458,MYS,Malaysia,X,94,wood_furniture,122200.0
+462,MDV,Maldives,X,94,wood_furniture,53300.0
+478,MRT,Mauritania,X,94,wood_furniture,2200.0
+496,MNG,Mongolia,X,94,wood_furniture,774000.0
+498,MDA,Rep. of Moldova,X,94,wood_furniture,2996700.0
+499,MNE,Montenegro,X,94,wood_furniture,21400.0
+504,MAR,Morocco,X,94,wood_furniture,137200.0
+528,NLD,Netherlands,X,94,wood_furniture,8745500.0
+579,NOR,Norway,X,94,wood_furniture,249900.0
+586,PAK,Pakistan,X,94,wood_furniture,26100.0
+608,PHL,Philippines,X,94,wood_furniture,93100.0
+616,POL,Poland,X,94,wood_furniture,130301500.0
+620,PRT,Portugal,X,94,wood_furniture,600.0
+634,QAT,Qatar,X,94,wood_furniture,900.0
+642,ROU,Romania,X,94,wood_furniture,6707100.0
+643,RUS,Russian Federation,X,94,wood_furniture,463351200.0
+682,SAU,Saudi Arabia,X,94,wood_furniture,45000.0
+688,SRB,Serbia,X,94,wood_furniture,1766300.0
+699,IND,India,X,94,wood_furniture,7200.0
+702,SGP,Singapore,X,94,wood_furniture,800.0
+703,SVK,Slovakia,X,94,wood_furniture,1636300.0
+704,VNM,Viet Nam,X,94,wood_furniture,300.0
+705,SVN,Slovenia,X,94,wood_furniture,435000.0
+724,ESP,Spain,X,94,wood_furniture,7293400.0
+729,SDN,Sudan,X,94,wood_furniture,13600.0
+752,SWE,Sweden,X,94,wood_furniture,21616200.0
+757,CHE,Switzerland,X,94,wood_furniture,463900.0
+762,TJK,Tajikistan,X,94,wood_furniture,509200.0
+764,THA,Thailand,X,94,wood_furniture,15500.0
+784,ARE,United Arab Emirates,X,94,wood_furniture,947800.0
+792,TUR,Türkiye,X,94,wood_furniture,21000.0
+795,TKM,Turkmenistan,X,94,wood_furniture,7800.0
+804,UKR,Ukraine,X,94,wood_furniture,26205100.0
+818,EGY,Egypt,X,94,wood_furniture,700.0
+826,GBR,United Kingdom,X,94,wood_furniture,15884800.0
+842,USA,USA,X,94,wood_furniture,13823600.0
+860,UZB,Uzbekistan,X,94,wood_furniture,1711100.0
+24,AGO,Angola,M,30,chem_pharma,50900.0
+32,ARG,Argentina,M,30,chem_pharma,770000.0
+36,AUS,Australia,M,30,chem_pharma,1085700.0
+40,AUT,Austria,M,30,chem_pharma,16364900.0
+50,BGD,Bangladesh,M,30,chem_pharma,335300.0
+51,ARM,Armenia,M,30,chem_pharma,93000.0
+56,BEL,Belgium,M,30,chem_pharma,20260300.0
+76,BRA,Brazil,M,30,chem_pharma,2813000.0
+100,BGR,Bulgaria,M,30,chem_pharma,8934600.0
+124,CAN,Canada,M,30,chem_pharma,390800.0
+156,CHN,China,M,30,chem_pharma,62142600.0
+191,HRV,Croatia,M,30,chem_pharma,3321600.0
+192,CUB,Cuba,M,30,chem_pharma,751500.0
+196,CYP,Cyprus,M,30,chem_pharma,235100.0
+203,CZE,Czechia,M,30,chem_pharma,5992300.0
+208,DNK,Denmark,M,30,chem_pharma,9843600.0
+214,DOM,Dominican Rep.,M,30,chem_pharma,128500.0
+233,EST,Estonia,M,30,chem_pharma,2228200.0
+246,FIN,Finland,M,30,chem_pharma,5310800.0
+251,FRA,France,M,30,chem_pharma,60931300.0
+275,PSE,State of Palestine,M,30,chem_pharma,5641300.0
+276,DEU,Germany,M,30,chem_pharma,151625400.0
+300,GRC,Greece,M,30,chem_pharma,2851200.0
+348,HUN,Hungary,M,30,chem_pharma,33407500.0
+360,IDN,Indonesia,M,30,chem_pharma,1366200.0
+364,IRN,Iran,M,30,chem_pharma,4645100.0
+372,IRL,Ireland,M,30,chem_pharma,26853600.0
+376,ISR,Israel,M,30,chem_pharma,652300.0
+380,ITA,Italy,M,30,chem_pharma,42868100.0
+392,JPN,Japan,M,30,chem_pharma,13522200.0
+398,KAZ,Kazakhstan,M,30,chem_pharma,1028300.0
+408,PRK,Dem. People's Rep. of Korea,M,30,chem_pharma,2600.0
+410,KOR,Rep. of Korea,M,30,chem_pharma,8168900.0
+417,KGZ,Kyrgyzstan,M,30,chem_pharma,100.0
+428,LVA,Latvia,M,30,chem_pharma,21260200.0
+440,LTU,Lithuania,M,30,chem_pharma,2003100.0
+470,MLT,Malta,M,30,chem_pharma,653700.0
+484,MEX,Mexico,M,30,chem_pharma,307800.0
+498,MDA,Rep. of Moldova,M,30,chem_pharma,1286800.0
+528,NLD,Netherlands,M,30,chem_pharma,22798100.0
+554,NZL,New Zealand,M,30,chem_pharma,1100.0
+579,NOR,Norway,M,30,chem_pharma,204800.0
+586,PAK,Pakistan,M,30,chem_pharma,930400.0
+616,POL,Poland,M,30,chem_pharma,25447700.0
+620,PRT,Portugal,M,30,chem_pharma,38800.0
+642,ROU,Romania,M,30,chem_pharma,14607900.0
+643,RUS,Russian Federation,M,30,chem_pharma,165912300.0
+682,SAU,Saudi Arabia,M,30,chem_pharma,26400.0
+688,SRB,Serbia,M,30,chem_pharma,5800.0
+699,IND,India,M,30,chem_pharma,51503000.0
+702,SGP,Singapore,M,30,chem_pharma,1682800.0
+703,SVK,Slovakia,M,30,chem_pharma,2130300.0
+704,VNM,Viet Nam,M,30,chem_pharma,1450100.0
+705,SVN,Slovenia,M,30,chem_pharma,42497500.0
+724,ESP,Spain,M,30,chem_pharma,17237300.0
+752,SWE,Sweden,M,30,chem_pharma,2794900.0
+757,CHE,Switzerland,M,30,chem_pharma,15403600.0
+764,THA,Thailand,M,30,chem_pharma,9700.0
+784,ARE,United Arab Emirates,M,30,chem_pharma,4730500.0
+792,TUR,Türkiye,M,30,chem_pharma,10872800.0
+795,TKM,Turkmenistan,M,30,chem_pharma,9400.0
+804,UKR,Ukraine,M,30,chem_pharma,22745900.0
+818,EGY,Egypt,M,30,chem_pharma,1471000.0
+826,GBR,United Kingdom,M,30,chem_pharma,13787400.0
+842,USA,USA,M,30,chem_pharma,39341000.0
+858,URY,Uruguay,M,30,chem_pharma,244700.0
+860,UZB,Uzbekistan,M,30,chem_pharma,766200.0
+4,AFG,Afghanistan,X,30,chem_pharma,82000.0
+31,AZE,Azerbaijan,X,30,chem_pharma,6219400.0
+36,AUS,Australia,X,30,chem_pharma,11100.0
+40,AUT,Austria,X,30,chem_pharma,34000.0
+51,ARM,Armenia,X,30,chem_pharma,2333500.0
+100,BGR,Bulgaria,X,30,chem_pharma,4800.0
+156,CHN,China,X,30,chem_pharma,1500.0
+191,HRV,Croatia,X,30,chem_pharma,88600.0
+192,CUB,Cuba,X,30,chem_pharma,80000.0
+203,CZE,Czechia,X,30,chem_pharma,76200.0
+233,EST,Estonia,X,30,chem_pharma,313000.0
+268,GEO,Georgia,X,30,chem_pharma,3836100.0
+276,DEU,Germany,X,30,chem_pharma,361300.0
+348,HUN,Hungary,X,30,chem_pharma,124900.0
+368,IRQ,Iraq,X,30,chem_pharma,935300.0
+380,ITA,Italy,X,30,chem_pharma,215400.0
+392,JPN,Japan,X,30,chem_pharma,75700.0
+398,KAZ,Kazakhstan,X,30,chem_pharma,15977900.0
+400,JOR,Jordan,X,30,chem_pharma,5200.0
+404,KEN,Kenya,X,30,chem_pharma,2200.0
+410,KOR,Rep. of Korea,X,30,chem_pharma,46000.0
+417,KGZ,Kyrgyzstan,X,30,chem_pharma,4417200.0
+418,LAO,Lao People's Dem. Rep.,X,30,chem_pharma,12100.0
+422,LBN,Lebanon,X,30,chem_pharma,313500.0
+428,LVA,Latvia,X,30,chem_pharma,478200.0
+434,LBY,Libya,X,30,chem_pharma,29200.0
+440,LTU,Lithuania,X,30,chem_pharma,128400.0
+496,MNG,Mongolia,X,30,chem_pharma,904500.0
+498,MDA,Rep. of Moldova,X,30,chem_pharma,5237700.0
+586,PAK,Pakistan,X,30,chem_pharma,459200.0
+616,POL,Poland,X,30,chem_pharma,4000.0
+634,QAT,Qatar,X,30,chem_pharma,52100.0
+642,ROU,Romania,X,30,chem_pharma,610600.0
+643,RUS,Russian Federation,X,30,chem_pharma,246390600.0
+688,SRB,Serbia,X,30,chem_pharma,33200.0
+703,SVK,Slovakia,X,30,chem_pharma,80800.0
+704,VNM,Viet Nam,X,30,chem_pharma,1473100.0
+706,SOM,Somalia,X,30,chem_pharma,5600.0
+729,SDN,Sudan,X,30,chem_pharma,2600.0
+760,SYR,Syria,X,30,chem_pharma,701900.0
+762,TJK,Tajikistan,X,30,chem_pharma,368800.0
+784,ARE,United Arab Emirates,X,30,chem_pharma,320900.0
+792,TUR,Türkiye,X,30,chem_pharma,347700.0
+795,TKM,Turkmenistan,X,30,chem_pharma,1614600.0
+800,UGA,Uganda,X,30,chem_pharma,81000.0
+804,UKR,Ukraine,X,30,chem_pharma,5362300.0
+807,MKD,North Macedonia,X,30,chem_pharma,54900.0
+826,GBR,United Kingdom,X,30,chem_pharma,389900.0
+842,USA,USA,X,30,chem_pharma,44000.0
+860,UZB,Uzbekistan,X,30,chem_pharma,10535100.0
+887,YEM,Yemen,X,30,chem_pharma,126100.0
+31,AZE,Azerbaijan,M,39,chem_pharma,5568500.0
+32,ARG,Argentina,M,39,chem_pharma,1900.0
+36,AUS,Australia,M,39,chem_pharma,29400.0
+40,AUT,Austria,M,39,chem_pharma,7323300.0
+50,BGD,Bangladesh,M,39,chem_pharma,3500.0
+51,ARM,Armenia,M,39,chem_pharma,260500.0
+56,BEL,Belgium,M,39,chem_pharma,29821000.0
+70,BIH,Bosnia Herzegovina,M,39,chem_pharma,8900.0
+76,BRA,Brazil,M,39,chem_pharma,561500.0
+100,BGR,Bulgaria,M,39,chem_pharma,715500.0
+104,MMR,Myanmar,M,39,chem_pharma,32400.0
+116,KHM,Cambodia,M,39,chem_pharma,8000.0
+124,CAN,Canada,M,39,chem_pharma,363500.0
+144,LKA,Sri Lanka,M,39,chem_pharma,2300.0
+152,CHL,Chile,M,39,chem_pharma,1200.0
+156,CHN,China,M,39,chem_pharma,107852600.0
+170,COL,Colombia,M,39,chem_pharma,21900.0
+188,CRI,Costa Rica,M,39,chem_pharma,294800.0
+191,HRV,Croatia,M,39,chem_pharma,692500.0
+196,CYP,Cyprus,M,39,chem_pharma,21200.0
+203,CZE,Czechia,M,39,chem_pharma,10305500.0
+208,DNK,Denmark,M,39,chem_pharma,3278500.0
+212,DMA,Dominica,M,39,chem_pharma,600.0
+214,DOM,Dominican Rep.,M,39,chem_pharma,600.0
+218,ECU,Ecuador,M,39,chem_pharma,100.0
+233,EST,Estonia,M,39,chem_pharma,842400.0
+246,FIN,Finland,M,39,chem_pharma,5734000.0
+251,FRA,France,M,39,chem_pharma,16544700.0
+268,GEO,Georgia,M,39,chem_pharma,3100.0
+276,DEU,Germany,M,39,chem_pharma,118968100.0
+300,GRC,Greece,M,39,chem_pharma,529700.0
+344,HKG,"China, Hong Kong SAR",M,39,chem_pharma,396300.0
+348,HUN,Hungary,M,39,chem_pharma,1934900.0
+352,ISL,Iceland,M,39,chem_pharma,200.0
+360,IDN,Indonesia,M,39,chem_pharma,29500.0
+372,IRL,Ireland,M,39,chem_pharma,446600.0
+376,ISR,Israel,M,39,chem_pharma,3326800.0
+380,ITA,Italy,M,39,chem_pharma,31954400.0
+392,JPN,Japan,M,39,chem_pharma,2866500.0
+398,KAZ,Kazakhstan,M,39,chem_pharma,127900.0
+404,KEN,Kenya,M,39,chem_pharma,100.0
+410,KOR,Rep. of Korea,M,39,chem_pharma,8490000.0
+414,KWT,Kuwait,M,39,chem_pharma,2800.0
+417,KGZ,Kyrgyzstan,M,39,chem_pharma,20200.0
+428,LVA,Latvia,M,39,chem_pharma,2059200.0
+440,LTU,Lithuania,M,39,chem_pharma,30629700.0
+442,LUX,Luxembourg,M,39,chem_pharma,1148700.0
+458,MYS,Malaysia,M,39,chem_pharma,1222600.0
+462,MDV,Maldives,M,39,chem_pharma,300.0
+470,MLT,Malta,M,39,chem_pharma,300.0
+478,MRT,Mauritania,M,39,chem_pharma,100.0
+480,MUS,Mauritius,M,39,chem_pharma,1900.0
+484,MEX,Mexico,M,39,chem_pharma,734600.0
+496,MNG,Mongolia,M,39,chem_pharma,200.0
+498,MDA,Rep. of Moldova,M,39,chem_pharma,370600.0
+504,MAR,Morocco,M,39,chem_pharma,99900.0
+512,OMN,Oman,M,39,chem_pharma,143400.0
+528,NLD,Netherlands,M,39,chem_pharma,12366800.0
+554,NZL,New Zealand,M,39,chem_pharma,24500.0
+562,NER,Niger,M,39,chem_pharma,100.0
+566,NGA,Nigeria,M,39,chem_pharma,1300.0
+570,NIU,Niue,M,39,chem_pharma,1100.0
+579,NOR,Norway,M,39,chem_pharma,370100.0
+586,PAK,Pakistan,M,39,chem_pharma,127900.0
+591,PAN,Panama,M,39,chem_pharma,2500.0
+608,PHL,Philippines,M,39,chem_pharma,4300.0
+616,POL,Poland,M,39,chem_pharma,117184100.0
+620,PRT,Portugal,M,39,chem_pharma,379700.0
+624,GNB,Guinea-Bissau,M,39,chem_pharma,200.0
+642,ROU,Romania,M,39,chem_pharma,1442700.0
+643,RUS,Russian Federation,M,39,chem_pharma,909131700.0
+674,SMR,San Marino,M,39,chem_pharma,28700.0
+682,SAU,Saudi Arabia,M,39,chem_pharma,332300.0
+688,SRB,Serbia,M,39,chem_pharma,9183000.0
+699,IND,India,M,39,chem_pharma,2710900.0
+702,SGP,Singapore,M,39,chem_pharma,2594900.0
+703,SVK,Slovakia,M,39,chem_pharma,3107100.0
+704,VNM,Viet Nam,M,39,chem_pharma,3126900.0
+705,SVN,Slovenia,M,39,chem_pharma,2497700.0
+710,ZAF,South Africa,M,39,chem_pharma,12800.0
+724,ESP,Spain,M,39,chem_pharma,10234100.0
+740,SUR,Suriname,M,39,chem_pharma,100.0
+752,SWE,Sweden,M,39,chem_pharma,3219400.0
+757,CHE,Switzerland,M,39,chem_pharma,6182900.0
+760,SYR,Syria,M,39,chem_pharma,200.0
+764,THA,Thailand,M,39,chem_pharma,589900.0
+784,ARE,United Arab Emirates,M,39,chem_pharma,4852800.0
+788,TUN,Tunisia,M,39,chem_pharma,19800.0
+792,TUR,Türkiye,M,39,chem_pharma,20048000.0
+795,TKM,Turkmenistan,M,39,chem_pharma,513600.0
+804,UKR,Ukraine,M,39,chem_pharma,57108600.0
+807,MKD,North Macedonia,M,39,chem_pharma,2100.0
+818,EGY,Egypt,M,39,chem_pharma,223400.0
+826,GBR,United Kingdom,M,39,chem_pharma,8643400.0
+842,USA,USA,M,39,chem_pharma,10102800.0
+860,UZB,Uzbekistan,M,39,chem_pharma,106800.0
+862,VEN,Venezuela,M,39,chem_pharma,1300.0
+24,AGO,Angola,X,39,chem_pharma,400.0
+31,AZE,Azerbaijan,X,39,chem_pharma,1843600.0
+36,AUS,Australia,X,39,chem_pharma,369400.0
+40,AUT,Austria,X,39,chem_pharma,286100.0
+44,BHS,Bahamas,X,39,chem_pharma,48100.0
+50,BGD,Bangladesh,X,39,chem_pharma,8600.0
+51,ARM,Armenia,X,39,chem_pharma,2062600.0
+56,BEL,Belgium,X,39,chem_pharma,260900.0
+70,BIH,Bosnia Herzegovina,X,39,chem_pharma,10000.0
+76,BRA,Brazil,X,39,chem_pharma,1119100.0
+100,BGR,Bulgaria,X,39,chem_pharma,2868100.0
+120,CMR,Cameroon,X,39,chem_pharma,4600.0
+124,CAN,Canada,X,39,chem_pharma,574700.0
+140,CAF,Central African Rep.,X,39,chem_pharma,100.0
+156,CHN,China,X,39,chem_pharma,143800.0
+170,COL,Colombia,X,39,chem_pharma,225300.0
+188,CRI,Costa Rica,X,39,chem_pharma,47600.0
+191,HRV,Croatia,X,39,chem_pharma,197700.0
+192,CUB,Cuba,X,39,chem_pharma,700.0
+196,CYP,Cyprus,X,39,chem_pharma,1600.0
+203,CZE,Czechia,X,39,chem_pharma,3539800.0
+208,DNK,Denmark,X,39,chem_pharma,2299900.0
+218,ECU,Ecuador,X,39,chem_pharma,2000.0
+233,EST,Estonia,X,39,chem_pharma,2536200.0
+234,FRO,Faroe Isds,X,39,chem_pharma,3700.0
+246,FIN,Finland,X,39,chem_pharma,69700.0
+251,FRA,France,X,39,chem_pharma,816400.0
+268,GEO,Georgia,X,39,chem_pharma,2024400.0
+276,DEU,Germany,X,39,chem_pharma,5771800.0
+288,GHA,Ghana,X,39,chem_pharma,100.0
+300,GRC,Greece,X,39,chem_pharma,2800.0
+324,GIN,Guinea,X,39,chem_pharma,3900.0
+344,HKG,"China, Hong Kong SAR",X,39,chem_pharma,900.0
+348,HUN,Hungary,X,39,chem_pharma,963700.0
+360,IDN,Indonesia,X,39,chem_pharma,20300.0
+364,IRN,Iran,X,39,chem_pharma,24400.0
+372,IRL,Ireland,X,39,chem_pharma,49900.0
+376,ISR,Israel,X,39,chem_pharma,406400.0
+380,ITA,Italy,X,39,chem_pharma,3056100.0
+384,CIV,Côte d'Ivoire,X,39,chem_pharma,2400.0
+392,JPN,Japan,X,39,chem_pharma,800.0
+398,KAZ,Kazakhstan,X,39,chem_pharma,22279400.0
+400,JOR,Jordan,X,39,chem_pharma,8400.0
+404,KEN,Kenya,X,39,chem_pharma,100.0
+410,KOR,Rep. of Korea,X,39,chem_pharma,63900.0
+414,KWT,Kuwait,X,39,chem_pharma,13800.0
+417,KGZ,Kyrgyzstan,X,39,chem_pharma,1580100.0
+428,LVA,Latvia,X,39,chem_pharma,11388700.0
+430,LBR,Liberia,X,39,chem_pharma,100.0
+440,LTU,Lithuania,X,39,chem_pharma,22467800.0
+442,LUX,Luxembourg,X,39,chem_pharma,706600.0
+466,MLI,Mali,X,39,chem_pharma,100.0
+470,MLT,Malta,X,39,chem_pharma,100.0
+484,MEX,Mexico,X,39,chem_pharma,12100.0
+496,MNG,Mongolia,X,39,chem_pharma,2031500.0
+498,MDA,Rep. of Moldova,X,39,chem_pharma,9423300.0
+499,MNE,Montenegro,X,39,chem_pharma,7600.0
+504,MAR,Morocco,X,39,chem_pharma,3500.0
+512,OMN,Oman,X,39,chem_pharma,26300.0
+528,NLD,Netherlands,X,39,chem_pharma,2739300.0
+554,NZL,New Zealand,X,39,chem_pharma,400.0
+558,NIC,Nicaragua,X,39,chem_pharma,200.0
+566,NGA,Nigeria,X,39,chem_pharma,100.0
+579,NOR,Norway,X,39,chem_pharma,407300.0
+586,PAK,Pakistan,X,39,chem_pharma,19600.0
+600,PRY,Paraguay,X,39,chem_pharma,200.0
+604,PER,Peru,X,39,chem_pharma,23700.0
+616,POL,Poland,X,39,chem_pharma,42956000.0
+620,PRT,Portugal,X,39,chem_pharma,445700.0
+634,QAT,Qatar,X,39,chem_pharma,100.0
+642,ROU,Romania,X,39,chem_pharma,7804600.0
+643,RUS,Russian Federation,X,39,chem_pharma,740312400.0
+682,SAU,Saudi Arabia,X,39,chem_pharma,300.0
+688,SRB,Serbia,X,39,chem_pharma,1080300.0
+699,IND,India,X,39,chem_pharma,4660300.0
+702,SGP,Singapore,X,39,chem_pharma,1000.0
+703,SVK,Slovakia,X,39,chem_pharma,2280800.0
+704,VNM,Viet Nam,X,39,chem_pharma,5600.0
+705,SVN,Slovenia,X,39,chem_pharma,3600.0
+710,ZAF,South Africa,X,39,chem_pharma,800.0
+716,ZWE,Zimbabwe,X,39,chem_pharma,3100.0
+724,ESP,Spain,X,39,chem_pharma,219100.0
+729,SDN,Sudan,X,39,chem_pharma,53600.0
+752,SWE,Sweden,X,39,chem_pharma,44700.0
+757,CHE,Switzerland,X,39,chem_pharma,19000.0
+762,TJK,Tajikistan,X,39,chem_pharma,161900.0
+764,THA,Thailand,X,39,chem_pharma,200.0
+768,TGO,Togo,X,39,chem_pharma,500.0
+784,ARE,United Arab Emirates,X,39,chem_pharma,150100.0
+788,TUN,Tunisia,X,39,chem_pharma,150200.0
+792,TUR,Türkiye,X,39,chem_pharma,200500.0
+795,TKM,Turkmenistan,X,39,chem_pharma,216500.0
+800,UGA,Uganda,X,39,chem_pharma,2600.0
+804,UKR,Ukraine,X,39,chem_pharma,82602400.0
+818,EGY,Egypt,X,39,chem_pharma,174200.0
+826,GBR,United Kingdom,X,39,chem_pharma,577100.0
+834,TZA,United Rep. of Tanzania,X,39,chem_pharma,100.0
+842,USA,USA,X,39,chem_pharma,1882200.0
+860,UZB,Uzbekistan,X,39,chem_pharma,9549800.0
+862,VEN,Venezuela,X,39,chem_pharma,163600.0
+894,ZMB,Zambia,X,39,chem_pharma,400.0
+8,ALB,Albania,M,40,chem_pharma,100.0
+28,ATG,Antigua and Barbuda,M,40,chem_pharma,200.0
+31,AZE,Azerbaijan,M,40,chem_pharma,100.0
+32,ARG,Argentina,M,40,chem_pharma,108800.0
+36,AUS,Australia,M,40,chem_pharma,12200.0
+40,AUT,Austria,M,40,chem_pharma,1228700.0
+51,ARM,Armenia,M,40,chem_pharma,12800.0
+56,BEL,Belgium,M,40,chem_pharma,3211700.0
+70,BIH,Bosnia Herzegovina,M,40,chem_pharma,1300.0
+76,BRA,Brazil,M,40,chem_pharma,342700.0
+100,BGR,Bulgaria,M,40,chem_pharma,307800.0
+116,KHM,Cambodia,M,40,chem_pharma,45200.0
+124,CAN,Canada,M,40,chem_pharma,96200.0
+144,LKA,Sri Lanka,M,40,chem_pharma,482200.0
+148,TCD,Chad,M,40,chem_pharma,400.0
+156,CHN,China,M,40,chem_pharma,28235800.0
+188,CRI,Costa Rica,M,40,chem_pharma,7600.0
+191,HRV,Croatia,M,40,chem_pharma,4800.0
+196,CYP,Cyprus,M,40,chem_pharma,3400.0
+203,CZE,Czechia,M,40,chem_pharma,3503400.0
+208,DNK,Denmark,M,40,chem_pharma,565300.0
+218,ECU,Ecuador,M,40,chem_pharma,8100.0
+233,EST,Estonia,M,40,chem_pharma,192700.0
+246,FIN,Finland,M,40,chem_pharma,3567300.0
+251,FRA,France,M,40,chem_pharma,2904700.0
+276,DEU,Germany,M,40,chem_pharma,21246900.0
+288,GHA,Ghana,M,40,chem_pharma,284300.0
+300,GRC,Greece,M,40,chem_pharma,95800.0
+344,HKG,"China, Hong Kong SAR",M,40,chem_pharma,11500.0
+348,HUN,Hungary,M,40,chem_pharma,627800.0
+360,IDN,Indonesia,M,40,chem_pharma,372200.0
+364,IRN,Iran,M,40,chem_pharma,6000.0
+372,IRL,Ireland,M,40,chem_pharma,182500.0
+376,ISR,Israel,M,40,chem_pharma,52800.0
+380,ITA,Italy,M,40,chem_pharma,12601200.0
+384,CIV,Côte d'Ivoire,M,40,chem_pharma,7650500.0
+392,JPN,Japan,M,40,chem_pharma,2329600.0
+398,KAZ,Kazakhstan,M,40,chem_pharma,33100.0
+404,KEN,Kenya,M,40,chem_pharma,800.0
+410,KOR,Rep. of Korea,M,40,chem_pharma,1234600.0
+417,KGZ,Kyrgyzstan,M,40,chem_pharma,197200.0
+428,LVA,Latvia,M,40,chem_pharma,829800.0
+430,LBR,Liberia,M,40,chem_pharma,284900.0
+440,LTU,Lithuania,M,40,chem_pharma,2969200.0
+442,LUX,Luxembourg,M,40,chem_pharma,294800.0
+458,MYS,Malaysia,M,40,chem_pharma,14308600.0
+470,MLT,Malta,M,40,chem_pharma,23800.0
+484,MEX,Mexico,M,40,chem_pharma,330100.0
+498,MDA,Rep. of Moldova,M,40,chem_pharma,800.0
+499,MNE,Montenegro,M,40,chem_pharma,4000.0
+504,MAR,Morocco,M,40,chem_pharma,1600.0
+520,NRU,Naoero,M,40,chem_pharma,200.0
+528,NLD,Netherlands,M,40,chem_pharma,2222600.0
+554,NZL,New Zealand,M,40,chem_pharma,2100.0
+558,NIC,Nicaragua,M,40,chem_pharma,200.0
+566,NGA,Nigeria,M,40,chem_pharma,1903600.0
+579,NOR,Norway,M,40,chem_pharma,17900.0
+586,PAK,Pakistan,M,40,chem_pharma,21600.0
+608,PHL,Philippines,M,40,chem_pharma,6900.0
+616,POL,Poland,M,40,chem_pharma,17326600.0
+620,PRT,Portugal,M,40,chem_pharma,108300.0
+642,ROU,Romania,M,40,chem_pharma,741700.0
+643,RUS,Russian Federation,M,40,chem_pharma,149721400.0
+674,SMR,San Marino,M,40,chem_pharma,1300.0
+688,SRB,Serbia,M,40,chem_pharma,521600.0
+699,IND,India,M,40,chem_pharma,1932800.0
+702,SGP,Singapore,M,40,chem_pharma,10300.0
+703,SVK,Slovakia,M,40,chem_pharma,362000.0
+704,VNM,Viet Nam,M,40,chem_pharma,28626100.0
+705,SVN,Slovenia,M,40,chem_pharma,445800.0
+710,ZAF,South Africa,M,40,chem_pharma,61800.0
+724,ESP,Spain,M,40,chem_pharma,4291300.0
+752,SWE,Sweden,M,40,chem_pharma,963400.0
+757,CHE,Switzerland,M,40,chem_pharma,1419900.0
+764,THA,Thailand,M,40,chem_pharma,9374400.0
+784,ARE,United Arab Emirates,M,40,chem_pharma,1500.0
+788,TUN,Tunisia,M,40,chem_pharma,17200.0
+792,TUR,Türkiye,M,40,chem_pharma,14433200.0
+804,UKR,Ukraine,M,40,chem_pharma,6400400.0
+807,MKD,North Macedonia,M,40,chem_pharma,900.0
+826,GBR,United Kingdom,M,40,chem_pharma,1159500.0
+842,USA,USA,M,40,chem_pharma,2752200.0
+860,UZB,Uzbekistan,M,40,chem_pharma,555900.0
+862,VEN,Venezuela,M,40,chem_pharma,10700.0
+4,AFG,Afghanistan,X,40,chem_pharma,400.0
+12,DZA,Algeria,X,40,chem_pharma,200.0
+24,AGO,Angola,X,40,chem_pharma,6800.0
+31,AZE,Azerbaijan,X,40,chem_pharma,84600.0
+32,ARG,Argentina,X,40,chem_pharma,19600.0
+36,AUS,Australia,X,40,chem_pharma,2700.0
+44,BHS,Bahamas,X,40,chem_pharma,1900.0
+48,BHR,Bahrain,X,40,chem_pharma,300.0
+50,BGD,Bangladesh,X,40,chem_pharma,5100.0
+51,ARM,Armenia,X,40,chem_pharma,189300.0
+56,BEL,Belgium,X,40,chem_pharma,7900.0
+70,BIH,Bosnia Herzegovina,X,40,chem_pharma,24000.0
+76,BRA,Brazil,X,40,chem_pharma,27600.0
+100,BGR,Bulgaria,X,40,chem_pharma,37300.0
+104,MMR,Myanmar,X,40,chem_pharma,2500.0
+120,CMR,Cameroon,X,40,chem_pharma,12600.0
+124,CAN,Canada,X,40,chem_pharma,1000.0
+156,CHN,China,X,40,chem_pharma,30400.0
+178,COG,Congo,X,40,chem_pharma,4900.0
+192,CUB,Cuba,X,40,chem_pharma,22000.0
+203,CZE,Czechia,X,40,chem_pharma,2062300.0
+208,DNK,Denmark,X,40,chem_pharma,1800.0
+214,DOM,Dominican Rep.,X,40,chem_pharma,700.0
+218,ECU,Ecuador,X,40,chem_pharma,400.0
+231,ETH,Ethiopia,X,40,chem_pharma,800.0
+233,EST,Estonia,X,40,chem_pharma,40400.0
+246,FIN,Finland,X,40,chem_pharma,74100.0
+251,FRA,France,X,40,chem_pharma,28900.0
+262,DJI,Djibouti,X,40,chem_pharma,7100.0
+268,GEO,Georgia,X,40,chem_pharma,92200.0
+276,DEU,Germany,X,40,chem_pharma,291100.0
+288,GHA,Ghana,X,40,chem_pharma,200.0
+300,GRC,Greece,X,40,chem_pharma,300.0
+324,GIN,Guinea,X,40,chem_pharma,3100.0
+348,HUN,Hungary,X,40,chem_pharma,72700.0
+360,IDN,Indonesia,X,40,chem_pharma,9000.0
+364,IRN,Iran,X,40,chem_pharma,15800.0
+368,IRQ,Iraq,X,40,chem_pharma,100.0
+380,ITA,Italy,X,40,chem_pharma,150500.0
+392,JPN,Japan,X,40,chem_pharma,1900.0
+398,KAZ,Kazakhstan,X,40,chem_pharma,4411800.0
+400,JOR,Jordan,X,40,chem_pharma,8000.0
+414,KWT,Kuwait,X,40,chem_pharma,3500.0
+417,KGZ,Kyrgyzstan,X,40,chem_pharma,252700.0
+428,LVA,Latvia,X,40,chem_pharma,993100.0
+430,LBR,Liberia,X,40,chem_pharma,300.0
+440,LTU,Lithuania,X,40,chem_pharma,1960800.0
+458,MYS,Malaysia,X,40,chem_pharma,17000.0
+466,MLI,Mali,X,40,chem_pharma,100.0
+484,MEX,Mexico,X,40,chem_pharma,100.0
+496,MNG,Mongolia,X,40,chem_pharma,173700.0
+498,MDA,Rep. of Moldova,X,40,chem_pharma,229200.0
+504,MAR,Morocco,X,40,chem_pharma,100.0
+512,OMN,Oman,X,40,chem_pharma,300.0
+528,NLD,Netherlands,X,40,chem_pharma,12855600.0
+558,NIC,Nicaragua,X,40,chem_pharma,16400.0
+562,NER,Niger,X,40,chem_pharma,200.0
+566,NGA,Nigeria,X,40,chem_pharma,700.0
+579,NOR,Norway,X,40,chem_pharma,200.0
+586,PAK,Pakistan,X,40,chem_pharma,19400.0
+604,PER,Peru,X,40,chem_pharma,10700.0
+608,PHL,Philippines,X,40,chem_pharma,200.0
+616,POL,Poland,X,40,chem_pharma,9397300.0
+620,PRT,Portugal,X,40,chem_pharma,3900.0
+642,ROU,Romania,X,40,chem_pharma,2600.0
+643,RUS,Russian Federation,X,40,chem_pharma,70579300.0
+682,SAU,Saudi Arabia,X,40,chem_pharma,2300.0
+688,SRB,Serbia,X,40,chem_pharma,31400.0
+699,IND,India,X,40,chem_pharma,417200.0
+702,SGP,Singapore,X,40,chem_pharma,7200.0
+703,SVK,Slovakia,X,40,chem_pharma,4700.0
+704,VNM,Viet Nam,X,40,chem_pharma,312200.0
+705,SVN,Slovenia,X,40,chem_pharma,700.0
+710,ZAF,South Africa,X,40,chem_pharma,5600.0
+716,ZWE,Zimbabwe,X,40,chem_pharma,23100.0
+729,SDN,Sudan,X,40,chem_pharma,54300.0
+752,SWE,Sweden,X,40,chem_pharma,500.0
+760,SYR,Syria,X,40,chem_pharma,3400.0
+762,TJK,Tajikistan,X,40,chem_pharma,102600.0
+764,THA,Thailand,X,40,chem_pharma,1400.0
+768,TGO,Togo,X,40,chem_pharma,1100.0
+784,ARE,United Arab Emirates,X,40,chem_pharma,278300.0
+792,TUR,Türkiye,X,40,chem_pharma,22700.0
+795,TKM,Turkmenistan,X,40,chem_pharma,135900.0
+800,UGA,Uganda,X,40,chem_pharma,10900.0
+804,UKR,Ukraine,X,40,chem_pharma,6181200.0
+807,MKD,North Macedonia,X,40,chem_pharma,100.0
+818,EGY,Egypt,X,40,chem_pharma,7400.0
+826,GBR,United Kingdom,X,40,chem_pharma,34200.0
+842,USA,USA,X,40,chem_pharma,81200.0
+860,UZB,Uzbekistan,X,40,chem_pharma,544700.0
+862,VEN,Venezuela,X,40,chem_pharma,1400.0
+40,AUT,Austria,M,54,chem_pharma,14900.0
+56,BEL,Belgium,M,54,chem_pharma,2751400.0
+76,BRA,Brazil,M,54,chem_pharma,5900.0
+100,BGR,Bulgaria,M,54,chem_pharma,47000.0
+124,CAN,Canada,M,54,chem_pharma,600.0
+156,CHN,China,M,54,chem_pharma,53985200.0
+191,HRV,Croatia,M,54,chem_pharma,1900.0
+203,CZE,Czechia,M,54,chem_pharma,2164500.0
+208,DNK,Denmark,M,54,chem_pharma,18100.0
+246,FIN,Finland,M,54,chem_pharma,2200.0
+251,FRA,France,M,54,chem_pharma,340700.0
+276,DEU,Germany,M,54,chem_pharma,1956900.0
+300,GRC,Greece,M,54,chem_pharma,36100.0
+344,HKG,"China, Hong Kong SAR",M,54,chem_pharma,115700.0
+348,HUN,Hungary,M,54,chem_pharma,299600.0
+360,IDN,Indonesia,M,54,chem_pharma,280800.0
+364,IRN,Iran,M,54,chem_pharma,247200.0
+376,ISR,Israel,M,54,chem_pharma,190200.0
+380,ITA,Italy,M,54,chem_pharma,7007900.0
+392,JPN,Japan,M,54,chem_pharma,684000.0
+398,KAZ,Kazakhstan,M,54,chem_pharma,700.0
+410,KOR,Rep. of Korea,M,54,chem_pharma,1175700.0
+428,LVA,Latvia,M,54,chem_pharma,338100.0
+440,LTU,Lithuania,M,54,chem_pharma,989300.0
+498,MDA,Rep. of Moldova,M,54,chem_pharma,252200.0
+528,NLD,Netherlands,M,54,chem_pharma,45900.0
+586,PAK,Pakistan,M,54,chem_pharma,182500.0
+591,PAN,Panama,M,54,chem_pharma,1000.0
+616,POL,Poland,M,54,chem_pharma,10882400.0
+620,PRT,Portugal,M,54,chem_pharma,258600.0
+642,ROU,Romania,M,54,chem_pharma,387700.0
+643,RUS,Russian Federation,M,54,chem_pharma,34030800.0
+674,SMR,San Marino,M,54,chem_pharma,76300.0
+682,SAU,Saudi Arabia,M,54,chem_pharma,2627300.0
+694,SLE,Sierra Leone,M,54,chem_pharma,400.0
+699,IND,India,M,54,chem_pharma,5134600.0
+703,SVK,Slovakia,M,54,chem_pharma,187800.0
+704,VNM,Viet Nam,M,54,chem_pharma,207900.0
+705,SVN,Slovenia,M,54,chem_pharma,1697400.0
+724,ESP,Spain,M,54,chem_pharma,366200.0
+752,SWE,Sweden,M,54,chem_pharma,31700.0
+757,CHE,Switzerland,M,54,chem_pharma,125200.0
+760,SYR,Syria,M,54,chem_pharma,134900.0
+764,THA,Thailand,M,54,chem_pharma,199100.0
+784,ARE,United Arab Emirates,M,54,chem_pharma,873300.0
+792,TUR,Türkiye,M,54,chem_pharma,25149300.0
+795,TKM,Turkmenistan,M,54,chem_pharma,149000.0
+804,UKR,Ukraine,M,54,chem_pharma,73800.0
+818,EGY,Egypt,M,54,chem_pharma,2500.0
+826,GBR,United Kingdom,M,54,chem_pharma,1264300.0
+842,USA,USA,M,54,chem_pharma,4971100.0
+31,AZE,Azerbaijan,X,54,chem_pharma,180500.0
+51,ARM,Armenia,X,54,chem_pharma,106900.0
+56,BEL,Belgium,X,54,chem_pharma,4306400.0
+76,BRA,Brazil,X,54,chem_pharma,580200.0
+100,BGR,Bulgaria,X,54,chem_pharma,16100.0
+124,CAN,Canada,X,54,chem_pharma,865900.0
+156,CHN,China,X,54,chem_pharma,500.0
+196,CYP,Cyprus,X,54,chem_pharma,57200.0
+203,CZE,Czechia,X,54,chem_pharma,4361700.0
+233,EST,Estonia,X,54,chem_pharma,10000.0
+246,FIN,Finland,X,54,chem_pharma,13200.0
+251,FRA,France,X,54,chem_pharma,438000.0
+268,GEO,Georgia,X,54,chem_pharma,6700.0
+276,DEU,Germany,X,54,chem_pharma,9593000.0
+348,HUN,Hungary,X,54,chem_pharma,161900.0
+376,ISR,Israel,X,54,chem_pharma,1153500.0
+380,ITA,Italy,X,54,chem_pharma,4454400.0
+398,KAZ,Kazakhstan,X,54,chem_pharma,150400.0
+417,KGZ,Kyrgyzstan,X,54,chem_pharma,4000.0
+428,LVA,Latvia,X,54,chem_pharma,45600.0
+440,LTU,Lithuania,X,54,chem_pharma,8476600.0
+498,MDA,Rep. of Moldova,X,54,chem_pharma,59500.0
+528,NLD,Netherlands,X,54,chem_pharma,12775700.0
+579,NOR,Norway,X,54,chem_pharma,1306400.0
+616,POL,Poland,X,54,chem_pharma,7488100.0
+620,PRT,Portugal,X,54,chem_pharma,800.0
+642,ROU,Romania,X,54,chem_pharma,532400.0
+643,RUS,Russian Federation,X,54,chem_pharma,87445000.0
+688,SRB,Serbia,X,54,chem_pharma,1060500.0
+699,IND,India,X,54,chem_pharma,819300.0
+703,SVK,Slovakia,X,54,chem_pharma,824300.0
+705,SVN,Slovenia,X,54,chem_pharma,203800.0
+724,ESP,Spain,X,54,chem_pharma,463600.0
+757,CHE,Switzerland,X,54,chem_pharma,1000.0
+762,TJK,Tajikistan,X,54,chem_pharma,111300.0
+784,ARE,United Arab Emirates,X,54,chem_pharma,9001500.0
+788,TUN,Tunisia,X,54,chem_pharma,435600.0
+792,TUR,Türkiye,X,54,chem_pharma,5569600.0
+795,TKM,Turkmenistan,X,54,chem_pharma,237800.0
+804,UKR,Ukraine,X,54,chem_pharma,5150300.0
+807,MKD,North Macedonia,X,54,chem_pharma,122700.0
+818,EGY,Egypt,X,54,chem_pharma,287800.0
+826,GBR,United Kingdom,X,54,chem_pharma,59700.0
+860,UZB,Uzbekistan,X,54,chem_pharma,1850900.0
+40,AUT,Austria,M,55,chem_pharma,213100.0
+56,BEL,Belgium,M,55,chem_pharma,7136400.0
+100,BGR,Bulgaria,M,55,chem_pharma,1038300.0
+152,CHL,Chile,M,55,chem_pharma,100.0
+156,CHN,China,M,55,chem_pharma,18481300.0
+191,HRV,Croatia,M,55,chem_pharma,9400.0
+203,CZE,Czechia,M,55,chem_pharma,18800.0
+208,DNK,Denmark,M,55,chem_pharma,3400.0
+246,FIN,Finland,M,55,chem_pharma,246900.0
+251,FRA,France,M,55,chem_pharma,364600.0
+276,DEU,Germany,M,55,chem_pharma,842300.0
+300,GRC,Greece,M,55,chem_pharma,15800.0
+344,HKG,"China, Hong Kong SAR",M,55,chem_pharma,3400.0
+348,HUN,Hungary,M,55,chem_pharma,800.0
+360,IDN,Indonesia,M,55,chem_pharma,446500.0
+364,IRN,Iran,M,55,chem_pharma,2600.0
+380,ITA,Italy,M,55,chem_pharma,2151600.0
+392,JPN,Japan,M,55,chem_pharma,125000.0
+410,KOR,Rep. of Korea,M,55,chem_pharma,2374600.0
+428,LVA,Latvia,M,55,chem_pharma,11600.0
+440,LTU,Lithuania,M,55,chem_pharma,98100.0
+458,MYS,Malaysia,M,55,chem_pharma,6900.0
+504,MAR,Morocco,M,55,chem_pharma,100.0
+528,NLD,Netherlands,M,55,chem_pharma,32300.0
+579,NOR,Norway,M,55,chem_pharma,200.0
+586,PAK,Pakistan,M,55,chem_pharma,522600.0
+616,POL,Poland,M,55,chem_pharma,685800.0
+620,PRT,Portugal,M,55,chem_pharma,329900.0
+642,ROU,Romania,M,55,chem_pharma,62200.0
+643,RUS,Russian Federation,M,55,chem_pharma,30847400.0
+674,SMR,San Marino,M,55,chem_pharma,99200.0
+699,IND,India,M,55,chem_pharma,396900.0
+703,SVK,Slovakia,M,55,chem_pharma,600.0
+704,VNM,Viet Nam,M,55,chem_pharma,272200.0
+705,SVN,Slovenia,M,55,chem_pharma,37200.0
+724,ESP,Spain,M,55,chem_pharma,628000.0
+752,SWE,Sweden,M,55,chem_pharma,700.0
+757,CHE,Switzerland,M,55,chem_pharma,4400.0
+764,THA,Thailand,M,55,chem_pharma,170300.0
+792,TUR,Türkiye,M,55,chem_pharma,16339400.0
+804,UKR,Ukraine,M,55,chem_pharma,5458100.0
+818,EGY,Egypt,M,55,chem_pharma,127000.0
+826,GBR,United Kingdom,M,55,chem_pharma,312700.0
+842,USA,USA,M,55,chem_pharma,15873600.0
+860,UZB,Uzbekistan,M,55,chem_pharma,430000.0
+31,AZE,Azerbaijan,X,55,chem_pharma,511800.0
+51,ARM,Armenia,X,55,chem_pharma,144100.0
+56,BEL,Belgium,X,55,chem_pharma,416700.0
+70,BIH,Bosnia Herzegovina,X,55,chem_pharma,302400.0
+76,BRA,Brazil,X,55,chem_pharma,212400.0
+100,BGR,Bulgaria,X,55,chem_pharma,64900.0
+124,CAN,Canada,X,55,chem_pharma,79700.0
+178,COG,Congo,X,55,chem_pharma,1100.0
+191,HRV,Croatia,X,55,chem_pharma,134600.0
+196,CYP,Cyprus,X,55,chem_pharma,1400.0
+203,CZE,Czechia,X,55,chem_pharma,1060900.0
+233,EST,Estonia,X,55,chem_pharma,3508700.0
+246,FIN,Finland,X,55,chem_pharma,189200.0
+251,FRA,France,X,55,chem_pharma,471300.0
+268,GEO,Georgia,X,55,chem_pharma,12000.0
+276,DEU,Germany,X,55,chem_pharma,3838200.0
+300,GRC,Greece,X,55,chem_pharma,24400.0
+348,HUN,Hungary,X,55,chem_pharma,309500.0
+380,ITA,Italy,X,55,chem_pharma,4329000.0
+398,KAZ,Kazakhstan,X,55,chem_pharma,1399100.0
+417,KGZ,Kyrgyzstan,X,55,chem_pharma,1247800.0
+428,LVA,Latvia,X,55,chem_pharma,374700.0
+440,LTU,Lithuania,X,55,chem_pharma,1173700.0
+496,MNG,Mongolia,X,55,chem_pharma,181200.0
+498,MDA,Rep. of Moldova,X,55,chem_pharma,666400.0
+586,PAK,Pakistan,X,55,chem_pharma,4647400.0
+591,PAN,Panama,X,55,chem_pharma,500.0
+616,POL,Poland,X,55,chem_pharma,7189200.0
+642,ROU,Romania,X,55,chem_pharma,246400.0
+643,RUS,Russian Federation,X,55,chem_pharma,114889000.0
+688,SRB,Serbia,X,55,chem_pharma,1423000.0
+699,IND,India,X,55,chem_pharma,1911700.0
+703,SVK,Slovakia,X,55,chem_pharma,37700.0
+705,SVN,Slovenia,X,55,chem_pharma,8079000.0
+784,ARE,United Arab Emirates,X,55,chem_pharma,9259900.0
+792,TUR,Türkiye,X,55,chem_pharma,18431900.0
+795,TKM,Turkmenistan,X,55,chem_pharma,113500.0
+804,UKR,Ukraine,X,55,chem_pharma,4293300.0
+807,MKD,North Macedonia,X,55,chem_pharma,704300.0
+818,EGY,Egypt,X,55,chem_pharma,247100.0
+826,GBR,United Kingdom,X,55,chem_pharma,28900.0
+842,USA,USA,X,55,chem_pharma,27700.0
+860,UZB,Uzbekistan,X,55,chem_pharma,290100.0
+40,AUT,Austria,M,72,metals,2767600.0
+56,BEL,Belgium,M,72,metals,6396000.0
+156,CHN,China,M,72,metals,27988600.0
+203,CZE,Czechia,M,72,metals,1409600.0
+208,DNK,Denmark,M,72,metals,97700.0
+233,EST,Estonia,M,72,metals,18800.0
+246,FIN,Finland,M,72,metals,1325100.0
+251,FRA,France,M,72,metals,525500.0
+268,GEO,Georgia,M,72,metals,116200.0
+276,DEU,Germany,M,72,metals,18970500.0
+348,HUN,Hungary,M,72,metals,768100.0
+352,ISL,Iceland,M,72,metals,410300.0
+360,IDN,Indonesia,M,72,metals,141400.0
+376,ISR,Israel,M,72,metals,300.0
+380,ITA,Italy,M,72,metals,3576400.0
+392,JPN,Japan,M,72,metals,819700.0
+398,KAZ,Kazakhstan,M,72,metals,14052700.0
+410,KOR,Rep. of Korea,M,72,metals,4908400.0
+428,LVA,Latvia,M,72,metals,368100.0
+440,LTU,Lithuania,M,72,metals,17180200.0
+442,LUX,Luxembourg,M,72,metals,148800.0
+458,MYS,Malaysia,M,72,metals,14600.0
+498,MDA,Rep. of Moldova,M,72,metals,2976400.0
+528,NLD,Netherlands,M,72,metals,446500.0
+579,NOR,Norway,M,72,metals,704200.0
+616,POL,Poland,M,72,metals,13636000.0
+620,PRT,Portugal,M,72,metals,14400.0
+642,ROU,Romania,M,72,metals,2682900.0
+643,RUS,Russian Federation,M,72,metals,1974530500.0
+654,SHN,Saint Helena,M,72,metals,1300.0
+688,SRB,Serbia,M,72,metals,1546300.0
+699,IND,India,M,72,metals,4122100.0
+702,SGP,Singapore,M,72,metals,14900.0
+703,SVK,Slovakia,M,72,metals,6054200.0
+704,VNM,Viet Nam,M,72,metals,85900.0
+705,SVN,Slovenia,M,72,metals,2356000.0
+710,ZAF,South Africa,M,72,metals,166700.0
+724,ESP,Spain,M,72,metals,1819300.0
+752,SWE,Sweden,M,72,metals,4669400.0
+757,CHE,Switzerland,M,72,metals,7184000.0
+764,THA,Thailand,M,72,metals,169800.0
+792,TUR,Türkiye,M,72,metals,2745000.0
+804,UKR,Ukraine,M,72,metals,198352200.0
+826,GBR,United Kingdom,M,72,metals,62800.0
+842,USA,USA,M,72,metals,11900.0
+860,UZB,Uzbekistan,M,72,metals,28900.0
+31,AZE,Azerbaijan,X,72,metals,1000.0
+36,AUS,Australia,X,72,metals,29700.0
+40,AUT,Austria,X,72,metals,4842900.0
+44,BHS,Bahamas,X,72,metals,20000.0
+50,BGD,Bangladesh,X,72,metals,808000.0
+51,ARM,Armenia,X,72,metals,39600.0
+56,BEL,Belgium,X,72,metals,3049100.0
+76,BRA,Brazil,X,72,metals,8167800.0
+100,BGR,Bulgaria,X,72,metals,26444300.0
+178,COG,Congo,X,72,metals,3400.0
+203,CZE,Czechia,X,72,metals,22779500.0
+204,BEN,Benin,X,72,metals,1862200.0
+208,DNK,Denmark,X,72,metals,3100.0
+233,EST,Estonia,X,72,metals,29072300.0
+246,FIN,Finland,X,72,metals,4452700.0
+251,FRA,France,X,72,metals,2727200.0
+268,GEO,Georgia,X,72,metals,2100.0
+276,DEU,Germany,X,72,metals,107890200.0
+300,GRC,Greece,X,72,metals,53700.0
+348,HUN,Hungary,X,72,metals,2647200.0
+352,ISL,Iceland,X,72,metals,14336900.0
+372,IRL,Ireland,X,72,metals,15365400.0
+376,ISR,Israel,X,72,metals,73110200.0
+380,ITA,Italy,X,72,metals,29892400.0
+384,CIV,Côte d'Ivoire,X,72,metals,3388000.0
+392,JPN,Japan,X,72,metals,182400.0
+398,KAZ,Kazakhstan,X,72,metals,3341400.0
+400,JOR,Jordan,X,72,metals,5901800.0
+410,KOR,Rep. of Korea,X,72,metals,139200.0
+414,KWT,Kuwait,X,72,metals,4200.0
+417,KGZ,Kyrgyzstan,X,72,metals,44100.0
+428,LVA,Latvia,X,72,metals,19614600.0
+440,LTU,Lithuania,X,72,metals,174044900.0
+458,MYS,Malaysia,X,72,metals,48400.0
+466,MLI,Mali,X,72,metals,2970800.0
+498,MDA,Rep. of Moldova,X,72,metals,3962700.0
+504,MAR,Morocco,X,72,metals,374100.0
+512,OMN,Oman,X,72,metals,33400.0
+528,NLD,Netherlands,X,72,metals,65265400.0
+579,NOR,Norway,X,72,metals,19389400.0
+586,PAK,Pakistan,X,72,metals,85100.0
+616,POL,Poland,X,72,metals,201888700.0
+620,PRT,Portugal,X,72,metals,2258000.0
+642,ROU,Romania,X,72,metals,22918100.0
+643,RUS,Russian Federation,X,72,metals,288261000.0
+686,SEN,Senegal,X,72,metals,7724200.0
+688,SRB,Serbia,X,72,metals,8991900.0
+699,IND,India,X,72,metals,3300.0
+702,SGP,Singapore,X,72,metals,142800.0
+703,SVK,Slovakia,X,72,metals,2404300.0
+705,SVN,Slovenia,X,72,metals,94000.0
+710,ZAF,South Africa,X,72,metals,643900.0
+724,ESP,Spain,X,72,metals,637800.0
+752,SWE,Sweden,X,72,metals,292200.0
+757,CHE,Switzerland,X,72,metals,433700.0
+762,TJK,Tajikistan,X,72,metals,100.0
+768,TGO,Togo,X,72,metals,43200.0
+784,ARE,United Arab Emirates,X,72,metals,97100.0
+788,TUN,Tunisia,X,72,metals,53569900.0
+792,TUR,Türkiye,X,72,metals,17966900.0
+804,UKR,Ukraine,X,72,metals,35508000.0
+807,MKD,North Macedonia,X,72,metals,726100.0
+818,EGY,Egypt,X,72,metals,11816500.0
+826,GBR,United Kingdom,X,72,metals,30502000.0
+842,USA,USA,X,72,metals,2515500.0
+854,BFA,Burkina Faso,X,72,metals,1190300.0
+860,UZB,Uzbekistan,X,72,metals,402300.0
+31,AZE,Azerbaijan,M,73,metals,12200.0
+32,ARG,Argentina,M,73,metals,39400.0
+36,AUS,Australia,M,73,metals,118400.0
+40,AUT,Austria,M,73,metals,7074600.0
+51,ARM,Armenia,M,73,metals,51900.0
+56,BEL,Belgium,M,73,metals,1182800.0
+70,BIH,Bosnia Herzegovina,M,73,metals,107000.0
+76,BRA,Brazil,M,73,metals,156600.0
+100,BGR,Bulgaria,M,73,metals,558600.0
+104,MMR,Myanmar,M,73,metals,200.0
+108,BDI,Burundi,M,73,metals,100.0
+116,KHM,Cambodia,M,73,metals,600.0
+124,CAN,Canada,M,73,metals,522300.0
+144,LKA,Sri Lanka,M,73,metals,1600.0
+156,CHN,China,M,73,metals,125654400.0
+170,COL,Colombia,M,73,metals,1800.0
+191,HRV,Croatia,M,73,metals,200800.0
+196,CYP,Cyprus,M,73,metals,200.0
+203,CZE,Czechia,M,73,metals,17385100.0
+208,DNK,Denmark,M,73,metals,1087600.0
+212,DMA,Dominica,M,73,metals,700.0
+218,ECU,Ecuador,M,73,metals,19900.0
+233,EST,Estonia,M,73,metals,972300.0
+246,FIN,Finland,M,73,metals,3278200.0
+251,FRA,France,M,73,metals,2654800.0
+276,DEU,Germany,M,73,metals,54729000.0
+288,GHA,Ghana,M,73,metals,100.0
+300,GRC,Greece,M,73,metals,67000.0
+344,HKG,"China, Hong Kong SAR",M,73,metals,567400.0
+348,HUN,Hungary,M,73,metals,937500.0
+352,ISL,Iceland,M,73,metals,200.0
+360,IDN,Indonesia,M,73,metals,93400.0
+364,IRN,Iran,M,73,metals,1500.0
+372,IRL,Ireland,M,73,metals,221900.0
+376,ISR,Israel,M,73,metals,237900.0
+380,ITA,Italy,M,73,metals,29859600.0
+392,JPN,Japan,M,73,metals,1241800.0
+398,KAZ,Kazakhstan,M,73,metals,5317500.0
+410,KOR,Rep. of Korea,M,73,metals,1847300.0
+428,LVA,Latvia,M,73,metals,1187800.0
+440,LTU,Lithuania,M,73,metals,7695400.0
+442,LUX,Luxembourg,M,73,metals,45700.0
+458,MYS,Malaysia,M,73,metals,310300.0
+470,MLT,Malta,M,73,metals,100.0
+480,MUS,Mauritius,M,73,metals,100.0
+484,MEX,Mexico,M,73,metals,164900.0
+498,MDA,Rep. of Moldova,M,73,metals,27500.0
+504,MAR,Morocco,M,73,metals,4700.0
+516,NAM,Namibia,M,73,metals,200.0
+520,NRU,Naoero,M,73,metals,500.0
+528,NLD,Netherlands,M,73,metals,4735000.0
+554,NZL,New Zealand,M,73,metals,10400.0
+579,NOR,Norway,M,73,metals,165000.0
+586,PAK,Pakistan,M,73,metals,5300.0
+604,PER,Peru,M,73,metals,1100.0
+608,PHL,Philippines,M,73,metals,42400.0
+616,POL,Poland,M,73,metals,44738800.0
+620,PRT,Portugal,M,73,metals,670200.0
+634,QAT,Qatar,M,73,metals,100.0
+642,ROU,Romania,M,73,metals,1816100.0
+643,RUS,Russian Federation,M,73,metals,616771800.0
+652,BLM,Saint Barthélemy,M,73,metals,200.0
+654,SHN,Saint Helena,M,73,metals,300.0
+674,SMR,San Marino,M,73,metals,17200.0
+682,SAU,Saudi Arabia,M,73,metals,6400.0
+688,SRB,Serbia,M,73,metals,651600.0
+694,SLE,Sierra Leone,M,73,metals,3900.0
+699,IND,India,M,73,metals,4199100.0
+702,SGP,Singapore,M,73,metals,52300.0
+703,SVK,Slovakia,M,73,metals,1998000.0
+704,VNM,Viet Nam,M,73,metals,1320600.0
+705,SVN,Slovenia,M,73,metals,1739400.0
+710,ZAF,South Africa,M,73,metals,110500.0
+724,ESP,Spain,M,73,metals,5273100.0
+740,SUR,Suriname,M,73,metals,400.0
+752,SWE,Sweden,M,73,metals,3181600.0
+757,CHE,Switzerland,M,73,metals,7301900.0
+760,SYR,Syria,M,73,metals,500.0
+764,THA,Thailand,M,73,metals,296200.0
+772,TKL,Tokelau,M,73,metals,400.0
+784,ARE,United Arab Emirates,M,73,metals,106500.0
+788,TUN,Tunisia,M,73,metals,5400.0
+792,TUR,Türkiye,M,73,metals,16160400.0
+800,UGA,Uganda,M,73,metals,100.0
+804,UKR,Ukraine,M,73,metals,57426100.0
+807,MKD,North Macedonia,M,73,metals,17600.0
+818,EGY,Egypt,M,73,metals,10500.0
+826,GBR,United Kingdom,M,73,metals,2679900.0
+842,USA,USA,M,73,metals,7821100.0
+860,UZB,Uzbekistan,M,73,metals,30100.0
+862,VEN,Venezuela,M,73,metals,3000.0
+4,AFG,Afghanistan,X,73,metals,6700.0
+24,AGO,Angola,X,73,metals,8500.0
+31,AZE,Azerbaijan,X,73,metals,1606500.0
+32,ARG,Argentina,X,73,metals,9400.0
+36,AUS,Australia,X,73,metals,3700.0
+40,AUT,Austria,X,73,metals,3812500.0
+48,BHR,Bahrain,X,73,metals,200.0
+50,BGD,Bangladesh,X,73,metals,490600.0
+51,ARM,Armenia,X,73,metals,436500.0
+56,BEL,Belgium,X,73,metals,6327000.0
+70,BIH,Bosnia Herzegovina,X,73,metals,60400.0
+76,BRA,Brazil,X,73,metals,14000.0
+100,BGR,Bulgaria,X,73,metals,1402800.0
+104,MMR,Myanmar,X,73,metals,500.0
+120,CMR,Cameroon,X,73,metals,8900.0
+124,CAN,Canada,X,73,metals,106300.0
+152,CHL,Chile,X,73,metals,300.0
+156,CHN,China,X,73,metals,2409000.0
+170,COL,Colombia,X,73,metals,3700.0
+178,COG,Congo,X,73,metals,800.0
+191,HRV,Croatia,X,73,metals,700.0
+192,CUB,Cuba,X,73,metals,47600.0
+196,CYP,Cyprus,X,73,metals,400.0
+203,CZE,Czechia,X,73,metals,38831800.0
+208,DNK,Denmark,X,73,metals,183400.0
+214,DOM,Dominican Rep.,X,73,metals,1000.0
+218,ECU,Ecuador,X,73,metals,3320300.0
+226,GNQ,Equatorial Guinea,X,73,metals,1800.0
+231,ETH,Ethiopia,X,73,metals,100.0
+233,EST,Estonia,X,73,metals,6633300.0
+234,FRO,Faroe Isds,X,73,metals,3800.0
+246,FIN,Finland,X,73,metals,1571400.0
+251,FRA,France,X,73,metals,8882400.0
+262,DJI,Djibouti,X,73,metals,14300.0
+268,GEO,Georgia,X,73,metals,298800.0
+276,DEU,Germany,X,73,metals,59895800.0
+288,GHA,Ghana,X,73,metals,1300.0
+300,GRC,Greece,X,73,metals,52500.0
+320,GTM,Guatemala,X,73,metals,200.0
+324,GIN,Guinea,X,73,metals,2600.0
+348,HUN,Hungary,X,73,metals,5318000.0
+352,ISL,Iceland,X,73,metals,42400.0
+360,IDN,Indonesia,X,73,metals,53900.0
+364,IRN,Iran,X,73,metals,86400.0
+372,IRL,Ireland,X,73,metals,152200.0
+376,ISR,Israel,X,73,metals,17700.0
+380,ITA,Italy,X,73,metals,23987000.0
+384,CIV,Côte d'Ivoire,X,73,metals,6100.0
+392,JPN,Japan,X,73,metals,2400.0
+398,KAZ,Kazakhstan,X,73,metals,19920600.0
+400,JOR,Jordan,X,73,metals,3200.0
+410,KOR,Rep. of Korea,X,73,metals,3700.0
+414,KWT,Kuwait,X,73,metals,40700.0
+417,KGZ,Kyrgyzstan,X,73,metals,823100.0
+428,LVA,Latvia,X,73,metals,6960400.0
+430,LBR,Liberia,X,73,metals,700.0
+440,LTU,Lithuania,X,73,metals,43482100.0
+442,LUX,Luxembourg,X,73,metals,18600.0
+458,MYS,Malaysia,X,73,metals,9900.0
+484,MEX,Mexico,X,73,metals,4716800.0
+496,MNG,Mongolia,X,73,metals,111100.0
+498,MDA,Rep. of Moldova,X,73,metals,4099100.0
+499,MNE,Montenegro,X,73,metals,700.0
+504,MAR,Morocco,X,73,metals,400.0
+512,OMN,Oman,X,73,metals,7400.0
+528,NLD,Netherlands,X,73,metals,2868900.0
+554,NZL,New Zealand,X,73,metals,100.0
+558,NIC,Nicaragua,X,73,metals,11100.0
+579,NOR,Norway,X,73,metals,585400.0
+586,PAK,Pakistan,X,73,metals,90600.0
+604,PER,Peru,X,73,metals,246900.0
+608,PHL,Philippines,X,73,metals,3000.0
+616,POL,Poland,X,73,metals,59095000.0
+620,PRT,Portugal,X,73,metals,247400.0
+634,QAT,Qatar,X,73,metals,400.0
+642,ROU,Romania,X,73,metals,10412500.0
+643,RUS,Russian Federation,X,73,metals,665113800.0
+682,SAU,Saudi Arabia,X,73,metals,23200.0
+688,SRB,Serbia,X,73,metals,7923700.0
+699,IND,India,X,73,metals,441500.0
+702,SGP,Singapore,X,73,metals,8200.0
+703,SVK,Slovakia,X,73,metals,13151500.0
+704,VNM,Viet Nam,X,73,metals,10500.0
+705,SVN,Slovenia,X,73,metals,947300.0
+710,ZAF,South Africa,X,73,metals,891300.0
+716,ZWE,Zimbabwe,X,73,metals,31900.0
+724,ESP,Spain,X,73,metals,1723400.0
+729,SDN,Sudan,X,73,metals,97700.0
+752,SWE,Sweden,X,73,metals,133900.0
+757,CHE,Switzerland,X,73,metals,877500.0
+762,TJK,Tajikistan,X,73,metals,498100.0
+768,TGO,Togo,X,73,metals,6900.0
+784,ARE,United Arab Emirates,X,73,metals,253500.0
+792,TUR,Türkiye,X,73,metals,2042100.0
+795,TKM,Turkmenistan,X,73,metals,206300.0
+800,UGA,Uganda,X,73,metals,6500.0
+804,UKR,Ukraine,X,73,metals,63860900.0
+807,MKD,North Macedonia,X,73,metals,100.0
+818,EGY,Egypt,X,73,metals,14100.0
+826,GBR,United Kingdom,X,73,metals,6386800.0
+842,USA,USA,X,73,metals,27131800.0
+854,BFA,Burkina Faso,X,73,metals,200.0
+860,UZB,Uzbekistan,X,73,metals,5463600.0
+862,VEN,Venezuela,X,73,metals,200.0
+4,AFG,Afghanistan,M,84,machinery_elec,300.0
+31,AZE,Azerbaijan,M,84,machinery_elec,21900.0
+32,ARG,Argentina,M,84,machinery_elec,902600.0
+36,AUS,Australia,M,84,machinery_elec,477200.0
+40,AUT,Austria,M,84,machinery_elec,40152800.0
+51,ARM,Armenia,M,84,machinery_elec,423100.0
+56,BEL,Belgium,M,84,machinery_elec,14900100.0
+70,BIH,Bosnia Herzegovina,M,84,machinery_elec,632100.0
+76,BRA,Brazil,M,84,machinery_elec,2841700.0
+100,BGR,Bulgaria,M,84,machinery_elec,6084900.0
+116,KHM,Cambodia,M,84,machinery_elec,1700.0
+124,CAN,Canada,M,84,machinery_elec,5338500.0
+136,CYM,Cayman Isds,M,84,machinery_elec,19700.0
+144,LKA,Sri Lanka,M,84,machinery_elec,25500.0
+156,CHN,China,M,84,machinery_elec,624268600.0
+170,COL,Colombia,M,84,machinery_elec,12700.0
+180,COD,Dem. Rep. of the Congo,M,84,machinery_elec,3600.0
+188,CRI,Costa Rica,M,84,machinery_elec,15400.0
+191,HRV,Croatia,M,84,machinery_elec,336500.0
+192,CUB,Cuba,M,84,machinery_elec,11400.0
+196,CYP,Cyprus,M,84,machinery_elec,154100.0
+203,CZE,Czechia,M,84,machinery_elec,55739100.0
+208,DNK,Denmark,M,84,machinery_elec,13136600.0
+214,DOM,Dominican Rep.,M,84,machinery_elec,16100.0
+218,ECU,Ecuador,M,84,machinery_elec,7100.0
+222,SLV,El Salvador,M,84,machinery_elec,100.0
+231,ETH,Ethiopia,M,84,machinery_elec,33100.0
+233,EST,Estonia,M,84,machinery_elec,5771900.0
+234,FRO,Faroe Isds,M,84,machinery_elec,100.0
+246,FIN,Finland,M,84,machinery_elec,28246600.0
+251,FRA,France,M,84,machinery_elec,41209600.0
+268,GEO,Georgia,M,84,machinery_elec,49100.0
+276,DEU,Germany,M,84,machinery_elec,435708000.0
+300,GRC,Greece,M,84,machinery_elec,980700.0
+308,GRD,Grenada,M,84,machinery_elec,200.0
+340,HND,Honduras,M,84,machinery_elec,300.0
+344,HKG,"China, Hong Kong SAR",M,84,machinery_elec,510900.0
+348,HUN,Hungary,M,84,machinery_elec,10511700.0
+352,ISL,Iceland,M,84,machinery_elec,200600.0
+360,IDN,Indonesia,M,84,machinery_elec,1270200.0
+364,IRN,Iran,M,84,machinery_elec,352200.0
+372,IRL,Ireland,M,84,machinery_elec,4297100.0
+376,ISR,Israel,M,84,machinery_elec,3503100.0
+380,ITA,Italy,M,84,machinery_elec,238758500.0
+392,JPN,Japan,M,84,machinery_elec,30307300.0
+398,KAZ,Kazakhstan,M,84,machinery_elec,1239700.0
+400,JOR,Jordan,M,84,machinery_elec,41900.0
+408,PRK,Dem. People's Rep. of Korea,M,84,machinery_elec,700.0
+410,KOR,Rep. of Korea,M,84,machinery_elec,13599600.0
+417,KGZ,Kyrgyzstan,M,84,machinery_elec,2940100.0
+428,LVA,Latvia,M,84,machinery_elec,17710300.0
+440,LTU,Lithuania,M,84,machinery_elec,39636400.0
+442,LUX,Luxembourg,M,84,machinery_elec,721000.0
+458,MYS,Malaysia,M,84,machinery_elec,8338100.0
+470,MLT,Malta,M,84,machinery_elec,35200.0
+484,MEX,Mexico,M,84,machinery_elec,3240200.0
+498,MDA,Rep. of Moldova,M,84,machinery_elec,1090200.0
+499,MNE,Montenegro,M,84,machinery_elec,1000.0
+504,MAR,Morocco,M,84,machinery_elec,109700.0
+520,NRU,Naoero,M,84,machinery_elec,3300.0
+528,NLD,Netherlands,M,84,machinery_elec,37895200.0
+534,SXM,Saint Maarten,M,84,machinery_elec,100.0
+540,NCL,New Caledonia,M,84,machinery_elec,900.0
+554,NZL,New Zealand,M,84,machinery_elec,14300.0
+579,NOR,Norway,M,84,machinery_elec,559400.0
+586,PAK,Pakistan,M,84,machinery_elec,34800.0
+604,PER,Peru,M,84,machinery_elec,8500.0
+608,PHL,Philippines,M,84,machinery_elec,3179500.0
+612,PCN,Pitcairn,M,84,machinery_elec,48800.0
+616,POL,Poland,M,84,machinery_elec,154873300.0
+620,PRT,Portugal,M,84,machinery_elec,1345700.0
+642,ROU,Romania,M,84,machinery_elec,4449600.0
+643,RUS,Russian Federation,M,84,machinery_elec,1010085900.0
+674,SMR,San Marino,M,84,machinery_elec,412100.0
+682,SAU,Saudi Arabia,M,84,machinery_elec,3600.0
+688,SRB,Serbia,M,84,machinery_elec,2894500.0
+694,SLE,Sierra Leone,M,84,machinery_elec,700.0
+699,IND,India,M,84,machinery_elec,9483600.0
+702,SGP,Singapore,M,84,machinery_elec,3627900.0
+703,SVK,Slovakia,M,84,machinery_elec,20788000.0
+704,VNM,Viet Nam,M,84,machinery_elec,7096500.0
+705,SVN,Slovenia,M,84,machinery_elec,11320800.0
+710,ZAF,South Africa,M,84,machinery_elec,807700.0
+724,ESP,Spain,M,84,machinery_elec,39424300.0
+752,SWE,Sweden,M,84,machinery_elec,64607800.0
+757,CHE,Switzerland,M,84,machinery_elec,32071900.0
+760,SYR,Syria,M,84,machinery_elec,18000.0
+762,TJK,Tajikistan,M,84,machinery_elec,41900.0
+764,THA,Thailand,M,84,machinery_elec,10244200.0
+784,ARE,United Arab Emirates,M,84,machinery_elec,611700.0
+788,TUN,Tunisia,M,84,machinery_elec,315700.0
+792,TUR,Türkiye,M,84,machinery_elec,53714100.0
+804,UKR,Ukraine,M,84,machinery_elec,101322300.0
+807,MKD,North Macedonia,M,84,machinery_elec,46900.0
+818,EGY,Egypt,M,84,machinery_elec,1200.0
+826,GBR,United Kingdom,M,84,machinery_elec,60974400.0
+842,USA,USA,M,84,machinery_elec,82797900.0
+860,UZB,Uzbekistan,M,84,machinery_elec,51500.0
+862,VEN,Venezuela,M,84,machinery_elec,7800.0
+4,AFG,Afghanistan,X,84,machinery_elec,64100.0
+8,ALB,Albania,X,84,machinery_elec,5400.0
+12,DZA,Algeria,X,84,machinery_elec,114000.0
+24,AGO,Angola,X,84,machinery_elec,5371300.0
+31,AZE,Azerbaijan,X,84,machinery_elec,10562700.0
+32,ARG,Argentina,X,84,machinery_elec,1298300.0
+36,AUS,Australia,X,84,machinery_elec,263500.0
+40,AUT,Austria,X,84,machinery_elec,535000.0
+44,BHS,Bahamas,X,84,machinery_elec,500.0
+48,BHR,Bahrain,X,84,machinery_elec,800.0
+50,BGD,Bangladesh,X,84,machinery_elec,40100.0
+51,ARM,Armenia,X,84,machinery_elec,5670700.0
+56,BEL,Belgium,X,84,machinery_elec,1022500.0
+70,BIH,Bosnia Herzegovina,X,84,machinery_elec,1240500.0
+76,BRA,Brazil,X,84,machinery_elec,355900.0
+96,BRN,Brunei Darussalam,X,84,machinery_elec,203900.0
+100,BGR,Bulgaria,X,84,machinery_elec,1185400.0
+104,MMR,Myanmar,X,84,machinery_elec,43500.0
+108,BDI,Burundi,X,84,machinery_elec,1400.0
+120,CMR,Cameroon,X,84,machinery_elec,39400.0
+124,CAN,Canada,X,84,machinery_elec,728500.0
+144,LKA,Sri Lanka,X,84,machinery_elec,1000.0
+148,TCD,Chad,X,84,machinery_elec,500.0
+152,CHL,Chile,X,84,machinery_elec,1600.0
+156,CHN,China,X,84,machinery_elec,4060400.0
+170,COL,Colombia,X,84,machinery_elec,4800.0
+178,COG,Congo,X,84,machinery_elec,30200.0
+180,COD,Dem. Rep. of the Congo,X,84,machinery_elec,19900.0
+191,HRV,Croatia,X,84,machinery_elec,7000.0
+192,CUB,Cuba,X,84,machinery_elec,1370600.0
+196,CYP,Cyprus,X,84,machinery_elec,2900.0
+203,CZE,Czechia,X,84,machinery_elec,7932500.0
+204,BEN,Benin,X,84,machinery_elec,77700.0
+208,DNK,Denmark,X,84,machinery_elec,1993100.0
+214,DOM,Dominican Rep.,X,84,machinery_elec,62200.0
+218,ECU,Ecuador,X,84,machinery_elec,3000.0
+226,GNQ,Equatorial Guinea,X,84,machinery_elec,300.0
+231,ETH,Ethiopia,X,84,machinery_elec,56100.0
+233,EST,Estonia,X,84,machinery_elec,9074300.0
+234,FRO,Faroe Isds,X,84,machinery_elec,1400.0
+246,FIN,Finland,X,84,machinery_elec,1537200.0
+251,FRA,France,X,84,machinery_elec,1674700.0
+262,DJI,Djibouti,X,84,machinery_elec,120400.0
+266,GAB,Gabon,X,84,machinery_elec,600.0
+268,GEO,Georgia,X,84,machinery_elec,1633800.0
+276,DEU,Germany,X,84,machinery_elec,13875900.0
+288,GHA,Ghana,X,84,machinery_elec,107800.0
+300,GRC,Greece,X,84,machinery_elec,41800.0
+320,GTM,Guatemala,X,84,machinery_elec,1300.0
+324,GIN,Guinea,X,84,machinery_elec,95200.0
+340,HND,Honduras,X,84,machinery_elec,100.0
+344,HKG,"China, Hong Kong SAR",X,84,machinery_elec,61700.0
+348,HUN,Hungary,X,84,machinery_elec,3325900.0
+352,ISL,Iceland,X,84,machinery_elec,1100.0
+360,IDN,Indonesia,X,84,machinery_elec,134400.0
+364,IRN,Iran,X,84,machinery_elec,6474400.0
+368,IRQ,Iraq,X,84,machinery_elec,267600.0
+372,IRL,Ireland,X,84,machinery_elec,2894900.0
+376,ISR,Israel,X,84,machinery_elec,1821000.0
+380,ITA,Italy,X,84,machinery_elec,1304400.0
+384,CIV,Côte d'Ivoire,X,84,machinery_elec,65200.0
+392,JPN,Japan,X,84,machinery_elec,3200.0
+398,KAZ,Kazakhstan,X,84,machinery_elec,101129100.0
+400,JOR,Jordan,X,84,machinery_elec,45900.0
+404,KEN,Kenya,X,84,machinery_elec,15000.0
+410,KOR,Rep. of Korea,X,84,machinery_elec,269700.0
+414,KWT,Kuwait,X,84,machinery_elec,1400.0
+417,KGZ,Kyrgyzstan,X,84,machinery_elec,3209500.0
+422,LBN,Lebanon,X,84,machinery_elec,14800.0
+426,LSO,Lesotho,X,84,machinery_elec,400.0
+428,LVA,Latvia,X,84,machinery_elec,4700800.0
+430,LBR,Liberia,X,84,machinery_elec,11600.0
+440,LTU,Lithuania,X,84,machinery_elec,52628600.0
+442,LUX,Luxembourg,X,84,machinery_elec,30000.0
+450,MDG,Madagascar,X,84,machinery_elec,22200.0
+458,MYS,Malaysia,X,84,machinery_elec,400.0
+466,MLI,Mali,X,84,machinery_elec,1400.0
+470,MLT,Malta,X,84,machinery_elec,4500.0
+478,MRT,Mauritania,X,84,machinery_elec,3100.0
+484,MEX,Mexico,X,84,machinery_elec,26600.0
+496,MNG,Mongolia,X,84,machinery_elec,4395300.0
+498,MDA,Rep. of Moldova,X,84,machinery_elec,8803700.0
+499,MNE,Montenegro,X,84,machinery_elec,3200.0
+504,MAR,Morocco,X,84,machinery_elec,7400.0
+508,MOZ,Mozambique,X,84,machinery_elec,100.0
+512,OMN,Oman,X,84,machinery_elec,77000.0
+524,NPL,Nepal,X,84,machinery_elec,100.0
+528,NLD,Netherlands,X,84,machinery_elec,610000.0
+554,NZL,New Zealand,X,84,machinery_elec,2400.0
+558,NIC,Nicaragua,X,84,machinery_elec,372000.0
+562,NER,Niger,X,84,machinery_elec,21400.0
+566,NGA,Nigeria,X,84,machinery_elec,608600.0
+579,NOR,Norway,X,84,machinery_elec,1344800.0
+586,PAK,Pakistan,X,84,machinery_elec,1771200.0
+604,PER,Peru,X,84,machinery_elec,17900.0
+608,PHL,Philippines,X,84,machinery_elec,12400.0
+616,POL,Poland,X,84,machinery_elec,19907500.0
+620,PRT,Portugal,X,84,machinery_elec,41700.0
+634,QAT,Qatar,X,84,machinery_elec,54000.0
+642,ROU,Romania,X,84,machinery_elec,558900.0
+643,RUS,Russian Federation,X,84,machinery_elec,1394390600.0
+646,RWA,Rwanda,X,84,machinery_elec,2300.0
+682,SAU,Saudi Arabia,X,84,machinery_elec,658200.0
+686,SEN,Senegal,X,84,machinery_elec,5200.0
+688,SRB,Serbia,X,84,machinery_elec,2204400.0
+699,IND,India,X,84,machinery_elec,2436900.0
+702,SGP,Singapore,X,84,machinery_elec,27200.0
+703,SVK,Slovakia,X,84,machinery_elec,889200.0
+704,VNM,Viet Nam,X,84,machinery_elec,3471100.0
+705,SVN,Slovenia,X,84,machinery_elec,42200.0
+710,ZAF,South Africa,X,84,machinery_elec,126500.0
+716,ZWE,Zimbabwe,X,84,machinery_elec,2799700.0
+724,ESP,Spain,X,84,machinery_elec,661200.0
+729,SDN,Sudan,X,84,machinery_elec,235500.0
+752,SWE,Sweden,X,84,machinery_elec,214100.0
+757,CHE,Switzerland,X,84,machinery_elec,23600.0
+762,TJK,Tajikistan,X,84,machinery_elec,1325800.0
+764,THA,Thailand,X,84,machinery_elec,67500.0
+768,TGO,Togo,X,84,machinery_elec,11200.0
+784,ARE,United Arab Emirates,X,84,machinery_elec,1840700.0
+792,TUR,Türkiye,X,84,machinery_elec,2440700.0
+795,TKM,Turkmenistan,X,84,machinery_elec,656200.0
+800,UGA,Uganda,X,84,machinery_elec,74600.0
+804,UKR,Ukraine,X,84,machinery_elec,109054200.0
+807,MKD,North Macedonia,X,84,machinery_elec,110400.0
+818,EGY,Egypt,X,84,machinery_elec,5656000.0
+826,GBR,United Kingdom,X,84,machinery_elec,570100.0
+834,TZA,United Rep. of Tanzania,X,84,machinery_elec,3300.0
+842,USA,USA,X,84,machinery_elec,3397200.0
+854,BFA,Burkina Faso,X,84,machinery_elec,2400.0
+860,UZB,Uzbekistan,X,84,machinery_elec,16906400.0
+862,VEN,Venezuela,X,84,machinery_elec,12300.0
+887,YEM,Yemen,X,84,machinery_elec,500.0
+894,ZMB,Zambia,X,84,machinery_elec,900.0
+8,ALB,Albania,M,85,machinery_elec,2200.0
+12,DZA,Algeria,M,85,machinery_elec,100.0
+31,AZE,Azerbaijan,M,85,machinery_elec,7100.0
+32,ARG,Argentina,M,85,machinery_elec,3600.0
+36,AUS,Australia,M,85,machinery_elec,221800.0
+40,AUT,Austria,M,85,machinery_elec,13422500.0
+51,ARM,Armenia,M,85,machinery_elec,139400.0
+52,BRB,Barbados,M,85,machinery_elec,200.0
+56,BEL,Belgium,M,85,machinery_elec,1942200.0
+70,BIH,Bosnia Herzegovina,M,85,machinery_elec,316900.0
+76,BRA,Brazil,M,85,machinery_elec,570000.0
+84,BLZ,Belize,M,85,machinery_elec,100.0
+86,IOT,Br. Indian Ocean Terr.,M,85,machinery_elec,300.0
+100,BGR,Bulgaria,M,85,machinery_elec,4259000.0
+104,MMR,Myanmar,M,85,machinery_elec,100.0
+116,KHM,Cambodia,M,85,machinery_elec,28000.0
+124,CAN,Canada,M,85,machinery_elec,3279800.0
+144,LKA,Sri Lanka,M,85,machinery_elec,458700.0
+152,CHL,Chile,M,85,machinery_elec,1200.0
+156,CHN,China,M,85,machinery_elec,896432100.0
+170,COL,Colombia,M,85,machinery_elec,200.0
+188,CRI,Costa Rica,M,85,machinery_elec,122800.0
+191,HRV,Croatia,M,85,machinery_elec,2429600.0
+196,CYP,Cyprus,M,85,machinery_elec,7800.0
+203,CZE,Czechia,M,85,machinery_elec,33094400.0
+208,DNK,Denmark,M,85,machinery_elec,1679100.0
+212,DMA,Dominica,M,85,machinery_elec,700.0
+214,DOM,Dominican Rep.,M,85,machinery_elec,15500.0
+218,ECU,Ecuador,M,85,machinery_elec,800.0
+222,SLV,El Salvador,M,85,machinery_elec,35500.0
+233,EST,Estonia,M,85,machinery_elec,7931000.0
+234,FRO,Faroe Isds,M,85,machinery_elec,100.0
+246,FIN,Finland,M,85,machinery_elec,10309200.0
+251,FRA,France,M,85,machinery_elec,13081700.0
+268,GEO,Georgia,M,85,machinery_elec,600.0
+270,GMB,Gambia,M,85,machinery_elec,1200.0
+276,DEU,Germany,M,85,machinery_elec,121737300.0
+300,GRC,Greece,M,85,machinery_elec,44100.0
+308,GRD,Grenada,M,85,machinery_elec,100.0
+340,HND,Honduras,M,85,machinery_elec,700.0
+344,HKG,"China, Hong Kong SAR",M,85,machinery_elec,36302100.0
+348,HUN,Hungary,M,85,machinery_elec,14932500.0
+352,ISL,Iceland,M,85,machinery_elec,3400.0
+360,IDN,Indonesia,M,85,machinery_elec,625300.0
+364,IRN,Iran,M,85,machinery_elec,116900.0
+372,IRL,Ireland,M,85,machinery_elec,676300.0
+376,ISR,Israel,M,85,machinery_elec,1959700.0
+380,ITA,Italy,M,85,machinery_elec,36745100.0
+392,JPN,Japan,M,85,machinery_elec,12934800.0
+398,KAZ,Kazakhstan,M,85,machinery_elec,4429500.0
+408,PRK,Dem. People's Rep. of Korea,M,85,machinery_elec,300.0
+410,KOR,Rep. of Korea,M,85,machinery_elec,7004900.0
+414,KWT,Kuwait,M,85,machinery_elec,31100.0
+417,KGZ,Kyrgyzstan,M,85,machinery_elec,326900.0
+418,LAO,Lao People's Dem. Rep.,M,85,machinery_elec,5200.0
+428,LVA,Latvia,M,85,machinery_elec,37496100.0
+440,LTU,Lithuania,M,85,machinery_elec,13377200.0
+442,LUX,Luxembourg,M,85,machinery_elec,34800.0
+446,MAC,"China, Macao SAR",M,85,machinery_elec,200.0
+458,MYS,Malaysia,M,85,machinery_elec,17156800.0
+462,MDV,Maldives,M,85,machinery_elec,1800.0
+466,MLI,Mali,M,85,machinery_elec,100.0
+470,MLT,Malta,M,85,machinery_elec,166600.0
+478,MRT,Mauritania,M,85,machinery_elec,2500.0
+480,MUS,Mauritius,M,85,machinery_elec,700.0
+484,MEX,Mexico,M,85,machinery_elec,6238700.0
+496,MNG,Mongolia,M,85,machinery_elec,300.0
+498,MDA,Rep. of Moldova,M,85,machinery_elec,145300.0
+499,MNE,Montenegro,M,85,machinery_elec,1600.0
+504,MAR,Morocco,M,85,machinery_elec,318700.0
+520,NRU,Naoero,M,85,machinery_elec,1100.0
+528,NLD,Netherlands,M,85,machinery_elec,5970300.0
+554,NZL,New Zealand,M,85,machinery_elec,108100.0
+558,NIC,Nicaragua,M,85,machinery_elec,800.0
+579,NOR,Norway,M,85,machinery_elec,1272300.0
+608,PHL,Philippines,M,85,machinery_elec,5866600.0
+616,POL,Poland,M,85,machinery_elec,84539400.0
+620,PRT,Portugal,M,85,machinery_elec,1105000.0
+642,ROU,Romania,M,85,machinery_elec,6923300.0
+643,RUS,Russian Federation,M,85,machinery_elec,1017438200.0
+654,SHN,Saint Helena,M,85,machinery_elec,700.0
+659,KNA,Saint Kitts and Nevis,M,85,machinery_elec,1800.0
+674,SMR,San Marino,M,85,machinery_elec,9800.0
+682,SAU,Saudi Arabia,M,85,machinery_elec,300.0
+688,SRB,Serbia,M,85,machinery_elec,2327000.0
+690,SYC,Seychelles,M,85,machinery_elec,300.0
+694,SLE,Sierra Leone,M,85,machinery_elec,954300.0
+699,IND,India,M,85,machinery_elec,3372200.0
+702,SGP,Singapore,M,85,machinery_elec,869000.0
+703,SVK,Slovakia,M,85,machinery_elec,8170800.0
+704,VNM,Viet Nam,M,85,machinery_elec,9094900.0
+705,SVN,Slovenia,M,85,machinery_elec,12481000.0
+710,ZAF,South Africa,M,85,machinery_elec,691900.0
+724,ESP,Spain,M,85,machinery_elec,7341500.0
+740,SUR,Suriname,M,85,machinery_elec,700.0
+748,SWZ,Eswatini,M,85,machinery_elec,72300.0
+752,SWE,Sweden,M,85,machinery_elec,137646800.0
+757,CHE,Switzerland,M,85,machinery_elec,87558700.0
+762,TJK,Tajikistan,M,85,machinery_elec,100.0
+764,THA,Thailand,M,85,machinery_elec,4533300.0
+780,TTO,Trinidad and Tobago,M,85,machinery_elec,300.0
+784,ARE,United Arab Emirates,M,85,machinery_elec,1320700.0
+788,TUN,Tunisia,M,85,machinery_elec,175200.0
+792,TUR,Türkiye,M,85,machinery_elec,17133000.0
+795,TKM,Turkmenistan,M,85,machinery_elec,100.0
+798,TUV,Tuvalu,M,85,machinery_elec,1000.0
+804,UKR,Ukraine,M,85,machinery_elec,54937900.0
+807,MKD,North Macedonia,M,85,machinery_elec,1841800.0
+818,EGY,Egypt,M,85,machinery_elec,37400.0
+826,GBR,United Kingdom,M,85,machinery_elec,7753800.0
+842,USA,USA,M,85,machinery_elec,26754800.0
+860,UZB,Uzbekistan,M,85,machinery_elec,555300.0
+862,VEN,Venezuela,M,85,machinery_elec,400.0
+4,AFG,Afghanistan,X,85,machinery_elec,111700.0
+24,AGO,Angola,X,85,machinery_elec,201800.0
+31,AZE,Azerbaijan,X,85,machinery_elec,10163800.0
+32,ARG,Argentina,X,85,machinery_elec,12800.0
+36,AUS,Australia,X,85,machinery_elec,20600.0
+40,AUT,Austria,X,85,machinery_elec,2781600.0
+50,BGD,Bangladesh,X,85,machinery_elec,3663400.0
+51,ARM,Armenia,X,85,machinery_elec,7008000.0
+56,BEL,Belgium,X,85,machinery_elec,194000.0
+70,BIH,Bosnia Herzegovina,X,85,machinery_elec,199600.0
+76,BRA,Brazil,X,85,machinery_elec,40600.0
+100,BGR,Bulgaria,X,85,machinery_elec,2092900.0
+104,MMR,Myanmar,X,85,machinery_elec,344000.0
+108,BDI,Burundi,X,85,machinery_elec,700.0
+120,CMR,Cameroon,X,85,machinery_elec,23300.0
+124,CAN,Canada,X,85,machinery_elec,34500.0
+140,CAF,Central African Rep.,X,85,machinery_elec,300.0
+144,LKA,Sri Lanka,X,85,machinery_elec,100.0
+152,CHL,Chile,X,85,machinery_elec,21600.0
+156,CHN,China,X,85,machinery_elec,12941900.0
+170,COL,Colombia,X,85,machinery_elec,800.0
+178,COG,Congo,X,85,machinery_elec,9000.0
+180,COD,Dem. Rep. of the Congo,X,85,machinery_elec,800.0
+191,HRV,Croatia,X,85,machinery_elec,277100.0
+192,CUB,Cuba,X,85,machinery_elec,1475300.0
+196,CYP,Cyprus,X,85,machinery_elec,200.0
+203,CZE,Czechia,X,85,machinery_elec,20755600.0
+208,DNK,Denmark,X,85,machinery_elec,1862600.0
+214,DOM,Dominican Rep.,X,85,machinery_elec,2100.0
+218,ECU,Ecuador,X,85,machinery_elec,26800.0
+226,GNQ,Equatorial Guinea,X,85,machinery_elec,2200.0
+231,ETH,Ethiopia,X,85,machinery_elec,4200.0
+233,EST,Estonia,X,85,machinery_elec,3373300.0
+234,FRO,Faroe Isds,X,85,machinery_elec,3500.0
+246,FIN,Finland,X,85,machinery_elec,5892100.0
+251,FRA,France,X,85,machinery_elec,981600.0
+262,DJI,Djibouti,X,85,machinery_elec,34900.0
+268,GEO,Georgia,X,85,machinery_elec,3694900.0
+276,DEU,Germany,X,85,machinery_elec,69040700.0
+288,GHA,Ghana,X,85,machinery_elec,28700.0
+300,GRC,Greece,X,85,machinery_elec,284600.0
+324,GIN,Guinea,X,85,machinery_elec,25900.0
+340,HND,Honduras,X,85,machinery_elec,700.0
+344,HKG,"China, Hong Kong SAR",X,85,machinery_elec,4572000.0
+348,HUN,Hungary,X,85,machinery_elec,3878100.0
+360,IDN,Indonesia,X,85,machinery_elec,13700.0
+364,IRN,Iran,X,85,machinery_elec,696900.0
+368,IRQ,Iraq,X,85,machinery_elec,40000.0
+372,IRL,Ireland,X,85,machinery_elec,54700.0
+376,ISR,Israel,X,85,machinery_elec,3948700.0
+380,ITA,Italy,X,85,machinery_elec,1319600.0
+384,CIV,Côte d'Ivoire,X,85,machinery_elec,26300.0
+392,JPN,Japan,X,85,machinery_elec,76300.0
+398,KAZ,Kazakhstan,X,85,machinery_elec,30758100.0
+400,JOR,Jordan,X,85,machinery_elec,15500.0
+404,KEN,Kenya,X,85,machinery_elec,2000.0
+410,KOR,Rep. of Korea,X,85,machinery_elec,5283300.0
+414,KWT,Kuwait,X,85,machinery_elec,31600.0
+417,KGZ,Kyrgyzstan,X,85,machinery_elec,4482600.0
+418,LAO,Lao People's Dem. Rep.,X,85,machinery_elec,10000.0
+422,LBN,Lebanon,X,85,machinery_elec,72800.0
+428,LVA,Latvia,X,85,machinery_elec,12164000.0
+430,LBR,Liberia,X,85,machinery_elec,2400.0
+440,LTU,Lithuania,X,85,machinery_elec,33805300.0
+458,MYS,Malaysia,X,85,machinery_elec,11900.0
+462,MDV,Maldives,X,85,machinery_elec,200.0
+466,MLI,Mali,X,85,machinery_elec,2100.0
+470,MLT,Malta,X,85,machinery_elec,100.0
+478,MRT,Mauritania,X,85,machinery_elec,1800.0
+484,MEX,Mexico,X,85,machinery_elec,24100.0
+496,MNG,Mongolia,X,85,machinery_elec,911200.0
+498,MDA,Rep. of Moldova,X,85,machinery_elec,4025300.0
+499,MNE,Montenegro,X,85,machinery_elec,700.0
+504,MAR,Morocco,X,85,machinery_elec,1700.0
+512,OMN,Oman,X,85,machinery_elec,6000.0
+528,NLD,Netherlands,X,85,machinery_elec,3009200.0
+554,NZL,New Zealand,X,85,machinery_elec,1900.0
+558,NIC,Nicaragua,X,85,machinery_elec,23200.0
+562,NER,Niger,X,85,machinery_elec,2700.0
+566,NGA,Nigeria,X,85,machinery_elec,158400.0
+579,NOR,Norway,X,85,machinery_elec,702500.0
+586,PAK,Pakistan,X,85,machinery_elec,47600.0
+604,PER,Peru,X,85,machinery_elec,8700.0
+608,PHL,Philippines,X,85,machinery_elec,1000.0
+616,POL,Poland,X,85,machinery_elec,25651300.0
+620,PRT,Portugal,X,85,machinery_elec,106700.0
+634,QAT,Qatar,X,85,machinery_elec,16700.0
+642,ROU,Romania,X,85,machinery_elec,2679500.0
+643,RUS,Russian Federation,X,85,machinery_elec,1041265300.0
+646,RWA,Rwanda,X,85,machinery_elec,1800.0
+674,SMR,San Marino,X,85,machinery_elec,200.0
+682,SAU,Saudi Arabia,X,85,machinery_elec,606500.0
+686,SEN,Senegal,X,85,machinery_elec,5000.0
+688,SRB,Serbia,X,85,machinery_elec,1374200.0
+699,IND,India,X,85,machinery_elec,2536300.0
+702,SGP,Singapore,X,85,machinery_elec,177800.0
+703,SVK,Slovakia,X,85,machinery_elec,3648200.0
+704,VNM,Viet Nam,X,85,machinery_elec,1324500.0
+705,SVN,Slovenia,X,85,machinery_elec,8911100.0
+710,ZAF,South Africa,X,85,machinery_elec,71100.0
+716,ZWE,Zimbabwe,X,85,machinery_elec,33300.0
+724,ESP,Spain,X,85,machinery_elec,5136200.0
+729,SDN,Sudan,X,85,machinery_elec,70500.0
+752,SWE,Sweden,X,85,machinery_elec,93600.0
+757,CHE,Switzerland,X,85,machinery_elec,3795200.0
+762,TJK,Tajikistan,X,85,machinery_elec,1221600.0
+764,THA,Thailand,X,85,machinery_elec,3200.0
+768,TGO,Togo,X,85,machinery_elec,3500.0
+784,ARE,United Arab Emirates,X,85,machinery_elec,1879300.0
+788,TUN,Tunisia,X,85,machinery_elec,4500.0
+792,TUR,Türkiye,X,85,machinery_elec,995400.0
+795,TKM,Turkmenistan,X,85,machinery_elec,352100.0
+800,UGA,Uganda,X,85,machinery_elec,55400.0
+804,UKR,Ukraine,X,85,machinery_elec,52196100.0
+807,MKD,North Macedonia,X,85,machinery_elec,377500.0
+818,EGY,Egypt,X,85,machinery_elec,124800.0
+826,GBR,United Kingdom,X,85,machinery_elec,2029100.0
+842,USA,USA,X,85,machinery_elec,1408500.0
+854,BFA,Burkina Faso,X,85,machinery_elec,1000.0
+860,UZB,Uzbekistan,X,85,machinery_elec,2305500.0
+862,VEN,Venezuela,X,85,machinery_elec,1100.0
+887,YEM,Yemen,X,85,machinery_elec,400.0
+894,ZMB,Zambia,X,85,machinery_elec,200.0
+32,ARG,Argentina,M,87,vehicles,228100.0
+36,AUS,Australia,M,87,vehicles,878300.0
+40,AUT,Austria,M,87,vehicles,4010500.0
+50,BGD,Bangladesh,M,87,vehicles,24300.0
+51,ARM,Armenia,M,87,vehicles,204700.0
+56,BEL,Belgium,M,87,vehicles,1620700.0
+70,BIH,Bosnia Herzegovina,M,87,vehicles,400.0
+76,BRA,Brazil,M,87,vehicles,484800.0
+100,BGR,Bulgaria,M,87,vehicles,378200.0
+104,MMR,Myanmar,M,87,vehicles,3100.0
+116,KHM,Cambodia,M,87,vehicles,209200.0
+124,CAN,Canada,M,87,vehicles,1355600.0
+144,LKA,Sri Lanka,M,87,vehicles,75200.0
+156,CHN,China,M,87,vehicles,158280400.0
+191,HRV,Croatia,M,87,vehicles,53000.0
+203,CZE,Czechia,M,87,vehicles,4260500.0
+208,DNK,Denmark,M,87,vehicles,2278800.0
+233,EST,Estonia,M,87,vehicles,150700.0
+234,FRO,Faroe Isds,M,87,vehicles,600.0
+246,FIN,Finland,M,87,vehicles,1758900.0
+251,FRA,France,M,87,vehicles,6207200.0
+276,DEU,Germany,M,87,vehicles,72981000.0
+300,GRC,Greece,M,87,vehicles,32800.0
+340,HND,Honduras,M,87,vehicles,100.0
+344,HKG,"China, Hong Kong SAR",M,87,vehicles,41500.0
+348,HUN,Hungary,M,87,vehicles,5970100.0
+360,IDN,Indonesia,M,87,vehicles,320300.0
+364,IRN,Iran,M,87,vehicles,100.0
+372,IRL,Ireland,M,87,vehicles,561700.0
+380,ITA,Italy,M,87,vehicles,18977600.0
+392,JPN,Japan,M,87,vehicles,9158800.0
+398,KAZ,Kazakhstan,M,87,vehicles,9223500.0
+410,KOR,Rep. of Korea,M,87,vehicles,4734100.0
+417,KGZ,Kyrgyzstan,M,87,vehicles,3775700.0
+422,LBN,Lebanon,M,87,vehicles,100.0
+428,LVA,Latvia,M,87,vehicles,202800.0
+440,LTU,Lithuania,M,87,vehicles,7564200.0
+442,LUX,Luxembourg,M,87,vehicles,1400.0
+458,MYS,Malaysia,M,87,vehicles,2808200.0
+470,MLT,Malta,M,87,vehicles,200.0
+484,MEX,Mexico,M,87,vehicles,6260300.0
+504,MAR,Morocco,M,87,vehicles,35400.0
+524,NPL,Nepal,M,87,vehicles,700.0
+528,NLD,Netherlands,M,87,vehicles,2484500.0
+554,NZL,New Zealand,M,87,vehicles,100.0
+558,NIC,Nicaragua,M,87,vehicles,2500.0
+579,NOR,Norway,M,87,vehicles,10200.0
+586,PAK,Pakistan,M,87,vehicles,17300.0
+608,PHL,Philippines,M,87,vehicles,1100.0
+616,POL,Poland,M,87,vehicles,26647900.0
+620,PRT,Portugal,M,87,vehicles,191000.0
+642,ROU,Romania,M,87,vehicles,1410100.0
+643,RUS,Russian Federation,M,87,vehicles,733728200.0
+688,SRB,Serbia,M,87,vehicles,627800.0
+699,IND,India,M,87,vehicles,2688300.0
+702,SGP,Singapore,M,87,vehicles,23000.0
+703,SVK,Slovakia,M,87,vehicles,17170800.0
+704,VNM,Viet Nam,M,87,vehicles,128400.0
+705,SVN,Slovenia,M,87,vehicles,92000.0
+710,ZAF,South Africa,M,87,vehicles,44000.0
+724,ESP,Spain,M,87,vehicles,12409900.0
+752,SWE,Sweden,M,87,vehicles,4797500.0
+757,CHE,Switzerland,M,87,vehicles,1360600.0
+764,THA,Thailand,M,87,vehicles,778300.0
+784,ARE,United Arab Emirates,M,87,vehicles,84700.0
+788,TUN,Tunisia,M,87,vehicles,30100.0
+792,TUR,Türkiye,M,87,vehicles,23073000.0
+804,UKR,Ukraine,M,87,vehicles,15007900.0
+807,MKD,North Macedonia,M,87,vehicles,41300.0
+826,GBR,United Kingdom,M,87,vehicles,11059400.0
+842,USA,USA,M,87,vehicles,41512200.0
+860,UZB,Uzbekistan,M,87,vehicles,32200.0
+4,AFG,Afghanistan,X,87,vehicles,299000.0
+12,DZA,Algeria,X,87,vehicles,600.0
+20,AND,Andorra,X,87,vehicles,79400.0
+24,AGO,Angola,X,87,vehicles,35700.0
+31,AZE,Azerbaijan,X,87,vehicles,2603600.0
+32,ARG,Argentina,X,87,vehicles,6200.0
+36,AUS,Australia,X,87,vehicles,1500.0
+40,AUT,Austria,X,87,vehicles,1800.0
+48,BHR,Bahrain,X,87,vehicles,2800.0
+51,ARM,Armenia,X,87,vehicles,165000.0
+56,BEL,Belgium,X,87,vehicles,1200000.0
+70,BIH,Bosnia Herzegovina,X,87,vehicles,1953000.0
+100,BGR,Bulgaria,X,87,vehicles,1821600.0
+104,MMR,Myanmar,X,87,vehicles,2900.0
+120,CMR,Cameroon,X,87,vehicles,3600.0
+124,CAN,Canada,X,87,vehicles,68300.0
+152,CHL,Chile,X,87,vehicles,1800.0
+156,CHN,China,X,87,vehicles,640500.0
+178,COG,Congo,X,87,vehicles,17500.0
+180,COD,Dem. Rep. of the Congo,X,87,vehicles,4500.0
+192,CUB,Cuba,X,87,vehicles,750000.0
+203,CZE,Czechia,X,87,vehicles,2550200.0
+204,BEN,Benin,X,87,vehicles,3100.0
+214,DOM,Dominican Rep.,X,87,vehicles,37600.0
+218,ECU,Ecuador,X,87,vehicles,500.0
+231,ETH,Ethiopia,X,87,vehicles,22300.0
+233,EST,Estonia,X,87,vehicles,615700.0
+251,FRA,France,X,87,vehicles,1070800.0
+262,DJI,Djibouti,X,87,vehicles,123300.0
+268,GEO,Georgia,X,87,vehicles,398600.0
+276,DEU,Germany,X,87,vehicles,27351700.0
+288,GHA,Ghana,X,87,vehicles,5700.0
+300,GRC,Greece,X,87,vehicles,5700.0
+324,GIN,Guinea,X,87,vehicles,26900.0
+348,HUN,Hungary,X,87,vehicles,4145100.0
+360,IDN,Indonesia,X,87,vehicles,29800.0
+368,IRQ,Iraq,X,87,vehicles,2800.0
+380,ITA,Italy,X,87,vehicles,700.0
+398,KAZ,Kazakhstan,X,87,vehicles,22501600.0
+414,KWT,Kuwait,X,87,vehicles,1500.0
+417,KGZ,Kyrgyzstan,X,87,vehicles,461100.0
+418,LAO,Lao People's Dem. Rep.,X,87,vehicles,700.0
+422,LBN,Lebanon,X,87,vehicles,700.0
+428,LVA,Latvia,X,87,vehicles,2453800.0
+430,LBR,Liberia,X,87,vehicles,10100.0
+440,LTU,Lithuania,X,87,vehicles,8726500.0
+450,MDG,Madagascar,X,87,vehicles,1000.0
+484,MEX,Mexico,X,87,vehicles,100.0
+496,MNG,Mongolia,X,87,vehicles,1263200.0
+498,MDA,Rep. of Moldova,X,87,vehicles,2473800.0
+504,MAR,Morocco,X,87,vehicles,200.0
+512,OMN,Oman,X,87,vehicles,15800.0
+528,NLD,Netherlands,X,87,vehicles,112900.0
+554,NZL,New Zealand,X,87,vehicles,600.0
+558,NIC,Nicaragua,X,87,vehicles,243800.0
+562,NER,Niger,X,87,vehicles,7300.0
+566,NGA,Nigeria,X,87,vehicles,2600.0
+579,NOR,Norway,X,87,vehicles,3600.0
+586,PAK,Pakistan,X,87,vehicles,2404500.0
+608,PHL,Philippines,X,87,vehicles,19400.0
+616,POL,Poland,X,87,vehicles,10375900.0
+620,PRT,Portugal,X,87,vehicles,3700.0
+634,QAT,Qatar,X,87,vehicles,2100.0
+642,ROU,Romania,X,87,vehicles,369300.0
+643,RUS,Russian Federation,X,87,vehicles,761624500.0
+646,RWA,Rwanda,X,87,vehicles,2100.0
+682,SAU,Saudi Arabia,X,87,vehicles,600.0
+686,SEN,Senegal,X,87,vehicles,5500.0
+688,SRB,Serbia,X,87,vehicles,1589800.0
+699,IND,India,X,87,vehicles,1467000.0
+702,SGP,Singapore,X,87,vehicles,49100.0
+703,SVK,Slovakia,X,87,vehicles,4300.0
+704,VNM,Viet Nam,X,87,vehicles,388300.0
+705,SVN,Slovenia,X,87,vehicles,36300.0
+710,ZAF,South Africa,X,87,vehicles,117200.0
+716,ZWE,Zimbabwe,X,87,vehicles,32500.0
+724,ESP,Spain,X,87,vehicles,64800.0
+729,SDN,Sudan,X,87,vehicles,98300.0
+752,SWE,Sweden,X,87,vehicles,5100.0
+757,CHE,Switzerland,X,87,vehicles,84400.0
+762,TJK,Tajikistan,X,87,vehicles,54400.0
+764,THA,Thailand,X,87,vehicles,4300.0
+768,TGO,Togo,X,87,vehicles,34400.0
+784,ARE,United Arab Emirates,X,87,vehicles,651000.0
+792,TUR,Türkiye,X,87,vehicles,67300.0
+795,TKM,Turkmenistan,X,87,vehicles,25500.0
+804,UKR,Ukraine,X,87,vehicles,34438500.0
+807,MKD,North Macedonia,X,87,vehicles,9400.0
+818,EGY,Egypt,X,87,vehicles,1008200.0
+826,GBR,United Kingdom,X,87,vehicles,15700.0
+842,USA,USA,X,87,vehicles,3900.0
+860,UZB,Uzbekistan,X,87,vehicles,1701600.0
+862,VEN,Venezuela,X,87,vehicles,4700.0
