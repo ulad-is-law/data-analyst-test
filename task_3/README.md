@@ -56,7 +56,6 @@ task_3/
 │   └── clustering.ipynb                       # Основной ноутбук с расчётами, визуализациями и выводами
 ├── src/
 │   └── fetch_comtrade.py                      # Скрипт выгрузки данных UN Comtrade API и сборки матрицы
-├── requirements.txt                           # Зависимости Python
 └── README.md                                  # Документация проекта
 ~~~
 
@@ -128,7 +127,7 @@ task_3/
 
 ~~~bash
 # 1. Установка зависимостей
-pip install -r task_3/requirements.txt
+pip install -r requirements.txt
 
 # 2. Выгрузка данных UN Comtrade API и сборка матриц (при необходимости пересобрать CSV)
 python task_3/src/fetch_comtrade.py
